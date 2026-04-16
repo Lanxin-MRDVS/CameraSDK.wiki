@@ -68,7 +68,7 @@ The controller features three main interfaces: 24V DC power input and two Fast E
 |------|------------|-------------|
 | CN6 | Ethernet | RJ45 female connector |
 | CN7 | CAN Interface | Pink: CAN_H; Purple: CAN_L; Black: GND |
-| CN8 | I/O Interface | 1: IN1+ 2: IN1- 3: IN2+ 4: IN2- 5: OUT1+ 6: OUT1- 7: OUT2+ 8: OUT2-<br>IO IN: 5-24V high valid<br>IO OUT: Push-pull output, supports 24V/100mA drive capability |
+| CN8 | I/O Interface | 1: IN1+<br>2: IN1-<br>3: IN2+<br>4: IN2-<br>5: OUT1+<br>6: OUT1-<br>7: OUT2+<br>8: OUT2-<br>IO IN: 5-24V high valid<br>IO OUT: Push-pull output, supports 24V/100mA drive capability |
 | CN9 | Power Interface | DC 24V/3A; 1: Positive; G: Negative |
 | CN10 | Audio Output | 3.5mm male connector |
 
