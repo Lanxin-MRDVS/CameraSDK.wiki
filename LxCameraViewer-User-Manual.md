@@ -61,7 +61,7 @@ Users can use this application to view and save high-precision image data captur
 - On the host computer, set the Ethernet adapter IP address connected to the camera to `192.168.100.x`, where x is any number between 3 and 254. The host IP and camera IP must not be the same.
 - Example: When the camera IP is `192.168.100.12`, set the host IP address to `192.168.100.89` with a subnet mask of `255.255.0.0`, as shown below:
 
-![IP Configuration Example](data:image/png;base64,...)
+![IP Configuration Example](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/2.2/p1.png)
 
 ### 2.3 Host Computer Installation
 
@@ -73,25 +73,9 @@ Users can use this application to view and save high-precision image data captur
 6. After installation completes, uncheck **Launch Lanxin-MRDVS** and click **Finish** (see Figure 4)
 7. The first time you launch the software, run it as administrator. Right-click the desktop shortcut and select **Run as administrator** (see Figure 5)
 
-![Figure 1 - Language Selection](data:image/png;base64,...)
-
-*Figure 1*
-
-![Figure 2 - Installation Path](data:image/png;base64,...)
-
-*Figure 2*
-
-![Figure 3 - Desktop Shortcut](data:image/png;base64,...)
-
-*Figure 3*
-
-![Figure 4 - Complete Installation](data:image/png;base64,...)
-
-*Figure 4*
-
-![Figure 5 - Run as Administrator](data:image/png;base64,...)
-
-*Figure 5*
+| ![col1](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/2.3/p1.png) | ![col1](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/2.3/p2.png)  | ![col1](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/2.3/p3.png)  | ![col1](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/2.3/p4.png)  | ![col1](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/2.3/p5.png)  |
+| :---: | :---: | :---: | :---: | :---: |
+| *Figure 1* | *Figure 2* | *Figure 3* | *Figure 4*| *Figure 5*|
 
 ### 2.4 Firewall Configuration
 
@@ -99,32 +83,32 @@ To connect to the camera, the firewall must be disabled. The steps below use Win
 
 1. Open the software and click **[Others]** at the top
 
-   ![Firewall Step 1](data:image/png;base64,...)
+   ![Firewall Step 1](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/2.4/p1.png)
    
    *Figure 1*
 
 2. Select **[Local network config]** in the panel that appears on the right
 
-   ![Firewall Step 2](data:image/png;base64,...)
+   ![Firewall Step 2](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/2.4/p2.png)
    
    *Figure 2*
 
 3. In the Network Card Configuration Tool, click the **[Open/Close]** button shown below
 
-   ![Firewall Step 3](data:image/png;base64,...)
+   ![Firewall Step 3](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/2.4/p3.png)
    
    *Figure 3*
 
 4. If a window like Figure 4 appears, the firewall is on. If a window like Figure 5 appears, the firewall is off.
 
-   ![Firewall On](data:image/png;base64,...) ![Firewall Off](data:image/png;base64,...)
-   
-   *Figure 4* &nbsp;&nbsp;&nbsp;&nbsp; *Figure 5*
+   | ![col1](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/2.4/p4.png) | ![col1](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/2.4/p5.png) |
+   | :---: | :---: |
+   | *Figure 4*| *Figure 5* |
 
 5. If the above method does not work, click **[Firewall Configuration Page]** and wait for the page to open.
 
-   ![Firewall Configuration Page](data:image/png;base64,...)
-   
+   ![col1](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/2.4/p6.png)
+
    *Figure 6*
 
 > **The firewall must be turned off to use the camera.**
@@ -153,7 +137,9 @@ The initial interface consists of three main sections:
 
 Double-clicking the menu bar area maximizes or restores the window. Hold the left mouse button and drag to move the interface.
 
-![Interface Overview - Camera Not Connected](data:image/png;base64,...)
+|![Interface Overview - Camera Not Connected](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.1/3.1.1.png)|![Interface Overview - Camera Connected](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.1/3.1.2.png)|
+|:----:|:---:|
+|Camera Not Connected|Camera Connected|
 
 #### 3.1.2 Interface Overview (Camera Connected)
 
@@ -196,21 +182,13 @@ After opening a camera, an additional right-side toolbar appears (Area 3, magent
 - The selected camera is highlighted in blue; unselected cameras appear in white (Figure 6 shows the second camera selected but not opened, and the first camera opened but not selected)
 - Multiple devices can be opened simultaneously (Figure 7). Ensure sufficient network bandwidth. Click a camera ID to switch between cameras
 
+![Device List](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.2/p1.png)
+
 *Figure 1*
 
-![Device List Location](data:image/png;base64,...)
-
-*Figure 2* &nbsp;&nbsp;&nbsp;&nbsp; *Figure 3*
-
-![Refresh Button](data:image/png;base64,...) ![Collapsed List](data:image/png;base64,...)
-
-*Figure 4* &nbsp;&nbsp;&nbsp;&nbsp; *Figure 5*
-
-![IP Hover](data:image/png;base64,...) ![Camera Status](data:image/png;base64,...)
-
-*Figure 6* &nbsp;&nbsp;&nbsp;&nbsp; *Figure 7*
-
-![Selected vs Opened](data:image/png;base64,...) ![Multiple Devices](data:image/png;base64,...)
+| ![Refresh Button](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.2/p2.png) | ![Collapsed List](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.2/p3.png)  | ![IP Hover](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.2/p4.png)  | ![Camera Status](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.2/p5.png)  | ![Selected vs Opened](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.2/p6.png)  |![Multiple Devices](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.2/p7.png) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+|*Figure 2* | *Figure 3* | *Figure 4* | *Figure 5*| *Figure 6*| *Figure 7*|
 
 ### 3.3 Current Information
 
@@ -224,13 +202,13 @@ After opening a camera, an additional right-side toolbar appears (Area 3, magent
 - Current information displays a maximum of 25 entries and can be scrolled with the mouse wheel. Older entries are overwritten
 - Click the collapse button to collapse this panel (Area 2, yellow in Figure 2)
 
+![Current Information Location](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.3/p1.png)
+
 *Figure 1*
 
-![Current Information Location](data:image/png;base64,...)
-
-*Figure 2* &nbsp;&nbsp;&nbsp;&nbsp; *Figure 3* &nbsp;&nbsp;&nbsp;&nbsp; *Figure 4*
-
-![Current Information Details](data:image/png;base64,...) ![Scrollbar](data:image/png;base64,...) ![Streaming Results](data:image/png;base64,...)
+| ![Current Information Details](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.3/p2.png) | ![Scrollbar](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.3/p3.png)  | ![Streaming Results](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.3/p4.png)  |
+| :---: | :---: | :---: |
+| *Figure 2* | *Figure 3* | *Figure 4* |
 
 ### 3.4 Device Information
 
@@ -248,14 +226,13 @@ After opening a camera, an additional right-side toolbar appears (Area 3, magent
 - Click the collapse button to collapse this panel (Area 2, yellow in Figure 2)
 - Right-click a specific item to copy its value (Figure 3 shows copying network speed information)
 
+![Device Information Location](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.4/p1.png)
+
 *Figure 1*
 
-![Device Information Location](data:image/png;base64,...)
-
-*Figure 2* &nbsp;&nbsp;&nbsp;&nbsp; *Figure 3*
-
-![Device Information Details](data:image/png;base64,...) ![Copy Item](data:image/png;base64,...)
-
+| ![Device Information Details](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.4/p2.png) | ![Copy Item](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.4/p3.png)  |
+| :---: | :---: |
+| *Figure 2* | *Figure 3* |
 
 ### 3.5 Image, Data Preview and Saving
 
@@ -266,13 +243,13 @@ After opening a camera, an additional right-side toolbar appears (Area 3, magent
 - The images in the center are the depth, amplitude, point cloud, and RGB images captured from the device
 - The white text at the bottom displays camera and image data (Figure 2)
 
+![Preview Area](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.5/p1.png)
+
 *Figure 1*
 
-![Preview Area](data:image/png;base64,...)
+![Image Data](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.5/p2.png)
 
 *Figure 2*
-
-![Image Data](data:image/png;base64,...)
 
 #### 3.5.2 Image (Flow) Controls
 
@@ -290,13 +267,13 @@ After opening a camera, an additional right-side toolbar appears (Area 3, magent
 - In Figure 2, the device is streaming and displaying depth, point cloud, RGB, and amplitude images
 - In Figure 3, the device has stopped streaming and no images are displayed
 
+![Streaming Enabled](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.5/p3.png)
+
 *Figure 2*
 
-![Streaming Enabled](data:image/png;base64,...)
+![Streaming Stopped](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.5/p4.png)
 
 *Figure 3*
-
-![Streaming Stopped](data:image/png;base64,...)
 
 #### 3.5.3 Image Data
 
@@ -310,9 +287,9 @@ After opening a camera, an additional right-side toolbar appears (Area 3, magent
 - When no pixels are selected, the default selection is pixel (0, 0)
 - Frame rate color indicators: green (> 12 fps), orange (6–12 fps), red (< 6 fps)
 
-*Figure 4*
+![Image Data Display](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.5/p5.png)
 
-![Image Data Display](data:image/png;base64,...)
+*Figure 4*
 
 #### 3.5.4 Image Display
 
@@ -328,13 +305,9 @@ Mouse operations:
 - Hold the left mouse button and drag to pan
 - Left-click to select a pixel; use arrow keys to move the selection (Figure 6)
 
-*Figure 5* &nbsp;&nbsp;&nbsp;&nbsp; *Figure 6*
-
-![Single Frame](data:image/png;base64,...) ![Dual Frame](data:image/png;base64,...)
-
-*Figure 7* &nbsp;&nbsp;&nbsp;&nbsp; *Figure 8*
-
-![Triple Frame](data:image/png;base64,...) ![Quadruple Frame](data:image/png;base64,...)
+| ![Single Frame](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.5/p6.png) | ![Dual Frame](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.5/p7.png) | ![Triple Frame](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.5/p8.png) | ![Quadruple Frame](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.5/p9.png) |
+| :---: | :---: | :---: | :---: |
+| *Figure 5* | *Figure 6* | *Figure 7* | *Figure 8* |
 
 #### 3.5.5 Point Cloud Operations
 
@@ -345,7 +318,7 @@ Mouse operations:
 **Point Cloud Keyboard Shortcuts**
 
 | Shortcut | Function |
-|----------|----------|
+|:----------:|----------|
 | W | Display grid model; press S to switch |
 | R | Reset camera view |
 | S | Display surface model; press W to switch |
@@ -375,17 +348,13 @@ The menu bar includes **[Basic]**, **[Algorithms]**, **[Others]**, and **[Langua
 - Clicking **[Others]** displays the options shown in Figure 4
 - Clicking **[Language]** displays the options shown in Figure 5
 
+![Menu Bar](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.6/p1.png)
+
 *Figure 1*
 
-![Menu Bar](data:image/png;base64,...)
-
-*Figure 2* &nbsp;&nbsp;&nbsp;&nbsp; *Figure 3*
-
-![Basic Menu](data:image/png;base64,...) ![Algorithms Menu](data:image/png;base64,...)
-
-*Figure 4* &nbsp;&nbsp;&nbsp;&nbsp; *Figure 5*
-
-![Others Menu](data:image/png;base64,...) ![Language Menu](data:image/png;base64,...)
+| ![Basic Menu](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.6/p2.png) | ![Algorithms Menu](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.6/p3.png) | ![Others Menu](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.6/p4.png) | ![Language Menu](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.6/p5.png) |
+| :---: | :---: | :---: | :---: |
+| *Figure 2* | *Figure 3* | *Figure 4* | *Figure 5* |
 
 
 ### 3.7 Function Bar
@@ -398,9 +367,9 @@ The menu bar includes **[Basic]**, **[Algorithms]**, **[Others]**, and **[Langua
   - For example, clicking **undistort** in 2D Settings (green box text) displays the API interface and enumeration values in the blue box
 - Expanded and collapsed states are shown in Figure 1 (2D Settings is expanded; others are collapsed)
 
-*Figure 1*
+![Display Functions](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.7/3.7.1.png)
 
-![Display Functions](data:image/png;base64,...)
+*Figure 1*
 
 #### 3.7.2 Basic Tools
 
@@ -408,35 +377,35 @@ Clicking **[Basic]** on the menu bar displays the basic tools settings on the ri
 
 Basic tools include **[Image Display Settings]**, **[2D Settings]**, **[3D Settings]**, **[Filtering]**, **[Hardware Interface]**, **[Collection Settings]**, and **[Function Settings]** (Figure 2). Function names and enumeration values are displayed in the blue box at the bottom (Figure 2).
 
+![Basic Tools](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.7/3.7.2/p1.png)
+
 *Figure 1*
 
-![Basic Tools](data:image/png;base64,...)
+![Basic Tools Details](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.7/3.7.2/p2.png)
 
 *Figure 2*
 
-![Basic Tools Details](data:image/png;base64,...)
-
 ##### 3.7.2.1 Image Display Settings
 
-| Setting | Description |
-|---------|-------------|
-| **[Display Camera Model]** | Show or hide the camera model on the point cloud image (Figures 4 and 5) |
-| **[Display pseudo color]** | Display depth colors on the point cloud; display RGB colors when RGB alignment is enabled |
-| **[Point stability]** | Stabilizes point cloud display when compatibility issues cause point cloud disappearance on some computers |
-| **[Sync up image]** | Modify the minimum depth displayed in the interface for depth and point cloud images; camera output remains unchanged |
-| **[Preserve interference frames]** | Modify the maximum depth displayed in the interface for depth and point cloud images; camera output remains unchanged |
-| **[Minimum Depth]** | Modify the minimum depth displayed in the interface for depth and point cloud images; camera output remains unchanged |
-| **[Maximum Depth]** | Modify the maximum depth displayed in the interface for depth and point cloud images; camera output remains unchanged |
-| **[Minimum Amp]** | Modify the minimum amplitude displayed in the interface for depth and point cloud images; camera output remains unchanged |
-| **[Maximum Amp]** | Modify the maximum amplitude displayed in the interface for depth and point cloud images; camera output remains unchanged |
+| Setting                             | Description                                                          |
+| ----------------------------------- | -------------------------------------------------------------------- |
+| **[Display Camera Model]**         | Toggle camera model overlay on point cloud (Figures 4–5)             |
+| **[Display Pseudo Color]**         | Apply depth pseudo-color; switches to RGB when alignment is enabled  |
+| **[Point Stability]**              | Stabilize point cloud rendering on systems with compatibility issues |
+| **[Sync Up Image]**                | Synchronize image display with camera feed                           |
+| **[Preserve Interference Frames]** | Retain interference frames in output stream                          |
+| **[Minimum Depth]**                | Set minimum depth threshold for display (output unaffected)          |
+| **[Maximum Depth]**                | Set maximum depth threshold for display (output unaffected)          |
+| **[Minimum Amp]**                  | Set minimum amplitude threshold for display (output unaffected)      |
+| **[Maximum Amp]**                  | Set maximum amplitude threshold for display (output unaffected)      |
+
+![Image Display Settings](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.7/3.7.2/p3.png)
 
 *Figure 3*
 
-![Image Display Settings](data:image/png;base64,...)
-
-*Figure 4* &nbsp;&nbsp;&nbsp;&nbsp; *Figure 5*
-
-![Camera Model Shown](data:image/png;base64,...) ![Camera Model Hidden](data:image/png;base64,...)
+| ![Camera Model Shown](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.7/3.7.2/p4.png) | ![Camera Model Hidden](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.7/3.7.2/p5.png) |
+| :---: | :---: |
+| *Figure 4* | *Figure 5* |
 
 ##### 3.7.2.2 2D Settings
 
@@ -451,9 +420,9 @@ Basic tools include **[Image Display Settings]**, **[2D Settings]**, **[3D Setti
 | **[Exposure]** | Manual exposure; configurable when auto exposure is disabled |
 | **[Gain]** | Manual gain; configurable when auto exposure is disabled |
 
-*Figure 6*
+![2D Settings](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.7/3.7.2/p6.png)
 
-![2D Settings](data:image/png;base64,...)
+*Figure 6*
 
 ##### 3.7.2.3 3D Settings
 
@@ -484,9 +453,9 @@ Basic tools include **[Image Display Settings]**, **[2D Settings]**, **[3D Setti
 | **[Height]** | Sets the height of the ROI area; can be modified after stopping the stream |
 | **[3D Frame Rate]** | Sets the point cloud image frame rate within the device frame rate range |
 
-*Figure 7*
+![3D Settings](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.7/3.7.2/p7.png)
 
-![3D Settings](data:image/png;base64,...)
+*Figure 7*
 
 ##### 3.7.2.4 Filtering Settings
 
@@ -504,9 +473,9 @@ Basic tools include **[Image Display Settings]**, **[2D Settings]**, **[3D Setti
 
 > **Note:** Setting Smooth Level, Noise Level, and Time Level all to 0 disables filtering.
 
-*Figure 8*
+![Filtering Settings](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.7/3.7.2/p7.png)
 
-![Filtering Settings](data:image/png;base64,...)
+*Figure 8*
 
 ##### 3.7.2.5 Hardware Interface
 
@@ -520,9 +489,9 @@ Basic tools include **[Image Display Settings]**, **[2D Settings]**, **[3D Setti
 | **[MODBUS Addr]** | MODBUS communication start address; default is 23 |
 | **[Get IO Status]** | Retrieves the current IO interface return status |
 
-*Figure 9*
+![Hardware Interface](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.7/3.7.2/p9.png)
 
-![Hardware Interface](data:image/png;base64,...)
+*Figure 9*
 
 ##### 3.7.2.6 Collection Settings
 
@@ -540,7 +509,7 @@ Basic tools include **[Image Display Settings]**, **[2D Settings]**, **[3D Setti
 
 *Figure 10*
 
-![Collection Settings](data:image/png;base64,...)
+![Collection Settings](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.7/3.7.2/p10.png)
 
 ##### 3.7.2.7 Function Settings
 
@@ -558,10 +527,9 @@ Basic tools include **[Image Display Settings]**, **[2D Settings]**, **[3D Setti
 | **[Update Version]** | Upgrade the camera firmware. After clicking, select a `.bin` file in the file dialog |
 | **[Camera Restart]** | Restart the camera. The camera will not shut down but will enter a reconnection state. Do not perform other operations during reconnection |
 
+![Function Settings](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.7/3.7.2/p11.png)
+
 *Figure 11*
-
-![Function Settings](data:image/png;base64,...)
-
 
 #### 3.7.3 Apply Algorithms
 
