@@ -700,7 +700,7 @@ The Network Card Configuration Tool provides the following features:
 | Point Cloud Disappears, Only White Frame Visible | Click the point cloud image and press the **M** key to enable point cloud stabilization |
 | Point Cloud Display Abnormal | Check if point cloud shortcut keys were pressed; enable point cloud stabilization |
 | Point Cloud Not Displayed After Opening Camera on Linux | Click and drag the point cloud image with the mouse to display it |
-| "VTK loading failed, point cloud will not be displayed; please check graphics card configuration and drivers" | - Check that the graphics card meets the minimum requirements<br>- Check that the graphics card driver is installed and functioning<br>- Point cloud display requires a dedicated graphics card with proper driver support |
+| VTK loading failed, point cloud will not be displayed; please check graphics card configuration and drivers | - Check that the graphics card meets the minimum requirements<br>- Check that the graphics card driver is installed and functioning<br>- Point cloud display requires a dedicated graphics card with proper driver support |
 
 ## 7. Help
 
