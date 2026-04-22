@@ -542,13 +542,13 @@ Clicking **[Algorithms]** on the menu bar displays the algorithm settings on the
   - **[Tray Identification settings]** (Figure 4)
 - **[Algorithm Ver.]**: Displays the version number of the currently selected algorithm
 
+![Algorithm Settings](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.7/3.7.3/p1.png)
+
 *Figure 1*
 
-![Algorithm Settings](data:image/png;base64,...)
-
-*Figure 2* &nbsp;&nbsp;&nbsp;&nbsp; *Figure 3* &nbsp;&nbsp;&nbsp;&nbsp; *Figure 4*
-
-![Close Algorithm](data:image/png;base64,...) ![Obstacle Avoidance](data:image/png;base64,...) ![Tray Identification](data:image/png;base64,...)
+| ![Close Algorithm](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.7/3.7.3/p2.png) | ![Obstacle Avoidance](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.7/3.7.3/p3.png) | ![Tray Identification](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.7/3.7.3/p4.png) |
+| :---: | :---: | :---: |
+| *Figure 2* | *Figure 3* | *Figure 4* |
 
 ##### 3.7.3.1 Obstacle Avoidance Settings
 
@@ -620,13 +620,13 @@ For detailed pallet detection settings, refer to the pallet detection function d
 | **[GPU Enable]** | Enable GPU-accelerated graphics processing |
 | **[Log Level]** | Control the verbosity of log output |
 
+![Others Menu](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.7/3.7.4/p1.png)
+
 *Figure 1*
 
-![Others Menu](data:image/png;base64,...)
+![Others Details](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.7/3.7.4/p2.png)
 
 *Figure 2*
-
-![Others Details](data:image/png;base64,...)
 
 ## 4. Accessing the Camera System
 
@@ -646,18 +646,9 @@ For detailed pallet detection settings, refer to the pallet detection function d
 
 > **Warning:** Do not modify system built-in configurations arbitrarily, as this may cause system instability.
 
-*Figure 1*
-
-![SSH Connection 1](data:image/png;base64,...)
-
-*Figure 2*
-
-![SSH Connection 2](data:image/png;base64,...)
-
-*Figure 3*
-
-![SSH Terminal](data:image/png;base64,...)
-
+| ![SSH Connection 1](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/4/p1.png) | ![SSH Connection 2](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/4/p2.png) | ![SSH Terminal](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/4/p3.png) |
+| :---: | :---: | :---: |
+| *Figure 1* | *Figure 2* | *Figure 3* |
 
 ## 5. Tool Instructions
 
@@ -668,13 +659,9 @@ For detailed pallet detection settings, refer to the pallet detection function d
 - Double-click the values after IP address, subnet mask, and gateway to edit
 - Click elsewhere to cancel modifications; press Enter to confirm (Figure 2)
 
-*Figure 1*
-
-![IP Config Tool](data:image/png;base64,...)
-
-*Figure 2*
-
-![IP Config Edit](data:image/png;base64,...)
+| ![IP Config Tool](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/5.1/p1.png) | ![IP Config Edit](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/5.1/p2.png) |
+| :---: | :---: |
+| *Figure 1* | *Figure 2* |
 
 ### 5.2 Communication Tool
 
@@ -682,9 +669,9 @@ For detailed pallet detection settings, refer to the pallet detection function d
 - Supports TCP, UDP, FTP, Modbus TCP, Modbus RTU, and CAN (Linux)
 - Supports multiple tabs
 
-*Figure 1*
+![Communication Tool](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/5.4.png)
 
-![Communication Tool](data:image/png;base64,...)
+*Figure 1*
 
 ### 5.3 Network Card Configuration Tool
 
@@ -697,9 +684,9 @@ The Network Card Configuration Tool provides the following features:
 - Open Network Connections Center
 - Language automatically follows the application language setting
 
-*Figure 1*
+![Network Card Config](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/5.5.png)
 
-![Network Card Config](data:image/png;base64,...)
+*Figure 1*
 
 ## 6. FAQ and Solutions
 
@@ -725,9 +712,10 @@ Click **[About]** in the upper right corner, or view the current information pan
 
 Right-click the software shortcut → **Open file location** → Go to the parent directory → All related documents can be found in the **Document** folder.
 
-![Help Document Location](data:image/png;base64,...)
+[Others Documents](https://github.com/Lanxin-MRDVS/CameraSDK/tree/master/Document)
 
 ---
 
+Last updated: April 2026
 *Hangzhou Lanxin Technology Co., Ltd. & MRDVS Co., Ltd.*  
 *All Rights Reserved.*
