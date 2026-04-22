@@ -717,5 +717,7 @@ Right-click the software shortcut → **Open file location** → Go to the paren
 ---
 
 *Last updated: April 2026*
-*Hangzhou Lanxin Technology Co., Ltd. & MRDVS Co., Ltd.*  
+
+*Hangzhou Lanxin Technology Co., Ltd. & MRDVS Co., Ltd.*
+
 *All Rights Reserved.*
