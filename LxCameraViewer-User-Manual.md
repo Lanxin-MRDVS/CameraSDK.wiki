@@ -457,7 +457,7 @@ Basic tools include **[Image Display Settings]**, **[2D Settings]**, **[3D Setti
 
 *Figure 7*
 
-##### 3.7.2.4 Filtering Settings
+##### 3.7.2.4 Filtering Settings /// [low signal detect]，[Smooth Level]，[Noise Level]，[Time Level]在操作软件中没有选项
 
 | Setting | Description |
 |---------|-------------|
@@ -466,7 +466,7 @@ Basic tools include **[Image Display Settings]**, **[2D Settings]**, **[3D Setti
 | **[Minimum Amplitude]** | Lower limit of intensity values. Below this value, the corresponding pixel in the depth image is set to zero (does not affect the amplitude image) |
 | **[Maximum Amplitude]** | Upper limit of intensity values. Above this value, the corresponding pixel in the depth image is set to zero (does not affect the amplitude image) |
 | **[low signal detect]** | Sets the small signal detection level; higher levels detect smaller signals |
-| **[Filtering Mode]** | Sets the filter masking level |
+| **[Filtering Mode]** | /// Sets the filter masking level, there are three options available: Simple, Normal, Expert.   |
 | **[Smooth Level]** | Controls the smoothing strength of spatial filtering, preserving edge details while reducing noise |
 | **[Noise Level]** | Sets the noise filtering threshold (higher value = more noise filtered) |
 | **[Time Level]** | Controls the strength of temporal filtering, using historical multi-frame data to improve depth data continuity |
@@ -477,7 +477,7 @@ Basic tools include **[Image Display Settings]**, **[2D Settings]**, **[3D Setti
 
 *Figure 8* /// figure 8 和figure 7 重复了
 
-##### 3.7.2.5 Hardware Interface
+##### 3.7.2.5 Hardware Interface /// 我用的中只有Get IO status一个选项
 
 | Setting | Description |
 |---------|-------------|
