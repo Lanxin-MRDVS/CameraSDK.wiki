@@ -475,7 +475,7 @@ Basic tools include **[Image Display Settings]**, **[2D Settings]**, **[3D Setti
 
 ![Filtering Settings](https://pub-f1dc758884b94eaba9d8c5d3d7575b62.r2.dev/lxcameraviewer/3.7/3.7.2/p7.png)
 
-*Figure 8*
+*Figure 8* /// figure 8 和figure 7 重复了
 
 ##### 3.7.2.5 Hardware Interface
 
