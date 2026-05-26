@@ -493,15 +493,15 @@ Basic tools include **[Image Display Settings]**, **[2D Settings]**, **[3D Setti
 
 *Figure 9*
 
-##### 3.7.2.6 Collection Settings
+##### 3.7.2.6 Collection Settings /// trigger mode 在我这个系统中没有
 
 | Setting | Description |
 |---------|-------------|
 | **[Sync Frame]** | Controls consistency of environmental conditions when capturing various image types |
 | **[Trigger Mode]** | Sets the streaming mode to continuous, passive, or active |
-| **[Cloud Save Method]** | **Normal** (Unordered Point Cloud): point count unchanged, width = width × height, height = 1 (Figure 3). **Ordered Point Cloud**: point count unchanged, width = ToF width, height = ToF height (Figure 4) |
+| **[Cloud Save Method]** | **Normal** (Unordered Point Cloud): point count unchanged, width = width × height, height = 1 (Figure 3). **Ordered Point Cloud**: point count unchanged, width = ToF width, height = ToF height (Figure 4) /// sparse, dense, compressed? |
 | **[Cloud Save Format]** | **BINARY**: saves in binary format. **ASCII**: saves in text-based ASCII format |
-| **[Point Cloud numeric Units]** | Sets the measurement unit for point cloud saved data |
+| **[Point Cloud numeric Units]** | /// Sets the measurement unit for point cloud saved data, two options available, mm and m|
 | **[Start Snap]** | Continuously saves the currently selected image type |
 | **[Open Save Path]** | Opens the folder where **[Save Single Image]** stores files |
 
