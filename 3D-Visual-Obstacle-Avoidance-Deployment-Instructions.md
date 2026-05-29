@@ -304,9 +304,19 @@ tection of obstacles within 500 mm above the ground, as shown in Figure 14.
 ---
 
 ## 7. Outputs
-- Indicates normal operation with no obstacles detected.
-- Indicates an obstacle detected within the warning zone (yellow box area).
-- Indicates an obstacle detected within the alarm zone (red box area).
+You can see the real-time outputs at Algorithm -> Algorithm output, shown in Figure 16. 
+
+<p align="center">
+<img width="1914" height="996" alt="PixPin_2026-05-29_16-26-25" src="https://github.com/user-attachments/assets/010ed1e6-5ee4-4180-9725-4e50572b9c0b" />
+<br>
+  <em>Figure 16: Output </em>
+</p>
+
+
+
+- 0 Indicates normal operation with no obstacles detected.
+- 1 Indicates an obstacle detected within the warning zone.
+- 2 Indicates an obstacle detected within the alarm zone.
 
 ---
 ## 8. Backup and synchronizing
