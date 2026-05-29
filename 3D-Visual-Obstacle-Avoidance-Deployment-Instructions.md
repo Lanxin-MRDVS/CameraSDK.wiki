@@ -23,14 +23,6 @@ possessing a degree of initiative and predictive capability.
 - Five operational modes with predictive capabilities
 
 ---
-## Connection settings
-
-- Before connecting the camera, please complete the following setup: The factory default IP address of the camera is 192.168.100.82. Ensure that your local network port (or Ethernet adapter) is configured to be in the same subnet before establishing a connection, as shown in Figure 3.1. 
-
-- Disable the firewall.
-
-- For more details about IP and Firewall configuration, please see the LxCameraViewer use manual at 
-
 
 ## Application Examples
 
@@ -63,27 +55,22 @@ camera installation height should not exceed 2 meters.
 
 ---
 
-## Camera Connection & Settings
+## Connection settings
 
-Before connecting, ensure your local network port is in the same subnet as the camera's default IP.
+- Before connecting the camera, please complete the following setup: The factory default IP address of the camera is 192.168.100.82. Ensure that your local network port (or Ethernet adapter) is configured to be in the same subnet before establishing a connection. 
 
-### Network Configuration
-- **Default Camera IP:** `192.168.100.82`
-- **Action:** Disable the firewall on your local machine.
+- Disable the firewall.
 
-### Steps:
-1. Open `LxCameraViewer` software.
-2. Navigate to **Other > Network > Camera IP configuration tool**.
-3. Edit the IP address, press Enter, and click **Confirm Modification**.
-4. The camera will restart automatically.
+- For more details about IP and Firewall configuration, please see the LxCameraViewer use manual at https://github.com/Lanxin-MRDVS/CameraSDK/wiki/LxCameraViewer-User-Manual 
 
-### Parameter Tuning
+
+## Choose the right algorithm 
 Depending on your camera model, adjust the settings as follows:
 
-| Camera Model | Algorithm Version | Recommended Settings |
-| :--- | :--- | :--- |
-| **S10** | Obstacle Avoidance 1.0 | Set **Glare Level** in 3D Settings to `1`. |
-| **S10 Pro** | Obstacle Avoidance 2.0 | Set **Exposure 1** to `650`, **Exposure 2** to `200`. |
+| Camera Model | Algorithm Version |
+| :--- | :--- | 
+| **S10** | Obstacle Avoidance 1.0 | 
+| **S10 Pro** | Obstacle Avoidance 2.0 | 
 
 > **Note:** For S10 Series, the minimum amplitude in filter settings does not need to be configured unless testing high-reflectivity objects.
 
