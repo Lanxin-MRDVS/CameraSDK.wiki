@@ -275,18 +275,17 @@ in Figure 13.
 obstacles within 10 mm below the installation height (ground level), as
 shown in Figure 14.
 - Obstacle Avoidance Height (Z-Upper): Indicates the camera’s de-
-tection of obstacles within 500 mm above the ground, as shown in Figure
-14.
+tection of obstacles within 500 mm above the ground, as shown in Figure 14.
 
 <p align="center">
-<img width="542" height="548" alt="Näyttökuva 2026-05-28 kello 17 26 37" src="https://github.com/user-attachments/assets/81f85f0d-d862-4b29-b26e-b3d63a9eaf2d" />
+<img width="504" height="520" alt="Näyttökuva 2026-05-28 kello 17 26 23" src="https://github.com/user-attachments/assets/d89a898f-fa76-4247-abbb-24d74f684323" />
 <br>
   <em>Figure 13:  y left, y right </em>
 </p>
 
 <p align="center">
-<img width="547" height="533" alt="Näyttökuva 2026-05-28 kello 17 26 12" src="https://github.com/user-attachments/assets/ae072475-57ee-4971-9f75-c665048e1f25" />
-<br>
+<img width="542" height="548" alt="Näyttökuva 2026-05-28 kello 17 26 37" src="https://github.com/user-attachments/assets/54e27530-6892-4055-af3d-064b16fc8765" />
+<br>  
   <em>Figure 14: on z, below z </em>
 </p>
 
