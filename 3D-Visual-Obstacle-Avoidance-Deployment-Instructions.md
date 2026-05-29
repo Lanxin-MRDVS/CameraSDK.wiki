@@ -1,7 +1,7 @@
 # 🚀 3D Visual Obstacle Avoidance Deployment Instructions
 
 **Version:**  Obstacle avoidance 1.0 and Obstacle avoidance 2.0  
-**Author:** Junhao Shao (MRDVS)  
+**Author:** Junhao Shao (MRDVS), Ruiyang Liu (MRDVS) 
 **Contact:** [davidkuul2002@gmail.com]  
 **Date:** May 2026
 
@@ -29,21 +29,24 @@ possessing a degree of initiative and predictive capability.
 ## 🏭 Application Examples
 
 ### 1. Autonomous Guided Vehicle (AGV)
-For AGVs, the camera should be installed at a relatively low position.
-- **Recommended Model:** S10 Series
-- **Installation:** Mount on the front surface in the direction of movement.
-- **Note:** Ensure the field of view (FOV) is completely unobstructed.
+As shown in the figure below, the camera on the autonomous guided vehicle
+is installed relatively low. It is recommended to use an S10 series camera and
+install it on the front surface of the autonomous guided vehicle in the direction
+of movement. When designing the structure, care must be taken to ensure an
+unobstructed field of view.
 
-![Autonomous Guided Vehicle](Näyttökuva_2026-05-26_kello_16.00.29.png)
+<img width="541" height="417" alt="Näyttökuva 2026-05-26 kello 16 00 29" src="https://github.com/user-attachments/assets/3d2ad932-317e-4baa-8dd2-10962eb381a9" />
 
 ### 2. Forklift
 For intelligent forklifts, the camera is installed at a higher position.
-- **Recommended Model:** S10 Series
-- **Angle:** Mount at a **30°-55° downward angle** to the forklift mast.
-- **Positioning:** The edge of the camera's FOV should be just above the front surface of the forklift.
-- **Height Limit:** Do not exceed **2 meters**.
+As shown in Figure 2.2, the intelligent forklift camera is installed at a relatively
+high position. It is recommended to use an S10 series camera, mounted at a
+30°-55° downward angle to the forklift mast, so that the edge of the camera’s
+field of view is just above the front surface of the forklift. Furthermore, the
+camera installation height should not exceed 2 meters.
 
-![Forklift](Näyttökuva_2026-05-26_kello_16.00.40.png)
+<img width="765" height="570" alt="Näyttökuva 2026-05-26 kello 16 00 40" src="https://github.com/user-attachments/assets/606cfd4a-86b8-4c1c-a69d-22e98878c710" />
+
 
 ---
 
