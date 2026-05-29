@@ -54,7 +54,18 @@ camera installation height should not exceed 2 meters.
 
 ---
 
-## 2. Connection settings
+## 2. Comparison between Obstacle avoidance 1.0 and Obstacle avoidance 2.0
+
+### Core functions supported by both 1.0 and 2.0
+
+The two algorithms share a same underlying architecture. They rely entirely on the camera's built-in computing power for localized processing, eliminating the need for external industrial PC resources. This lightweight design ensures real-time performance, making it perfectly suited for robot terminal. The universal features are as follows:
+
+
+
+
+---
+
+## 3. Connection settings
 
 - Before connecting the camera, please complete the following setup: The factory default IP address of the camera is 192.168.100.82. Ensure that your local network port (or Ethernet adapter) is configured to be in the same subnet before establishing a connection. 
 
@@ -105,7 +116,7 @@ exposure to 200, as shown in Figure 5.
 
 ---
 
-## 3. Algorithm Configuration
+## 4. Algorithm Configuration
 
 Depending on your camera model, choose the right algorithm:
 | Camera Model | Algorithm Version |
@@ -157,7 +168,7 @@ type. Using it may cause deviations in the obstacle avoidance results
 
 ---
 
-##  4. Extrinsic Calibration
+##  5. Extrinsic Calibration
 
 Proper calibration ensures the point cloud aligns with the real world.
 
@@ -221,7 +232,7 @@ parameters with other configurations.
 
 ---
 
-## 5. Obstacle Avoidance Zone Configuration
+## 6. Obstacle Avoidance Zone Configuration
 
 ### Parameter Definitions
 
@@ -297,13 +308,13 @@ tection of obstacles within 500 mm above the ground, as shown in Figure 14.
 
 ---
 
-## 6. Networking
+## 7. Networking
 
 (to be continued)
 
 ---
 
-## 7. Outputs
+## 8. Outputs
 You can see the real-time outputs at Algorithm -> Algorithm output, shown in Figure 16. 
 
 <p align="center">
@@ -319,7 +330,7 @@ You can see the real-time outputs at Algorithm -> Algorithm output, shown in Fig
 - 2 Indicates an obstacle detected within the alarm zone.
 
 ---
-## 8. Backup and synchronizing
+## 9. Backup and synchronizing
 
 After configuring the parameters through the steps above, you can back up the
 avoidance.json file located in the software installation path \Tools\params\Current
@@ -329,7 +340,7 @@ cute the ”Load Configuration from File” command, select the backed-up avoid-
 ance.json file, and wait for the settings to be applied.
 
 ---
-## 9. Troubleshooting
+## 10. Troubleshooting
 
 ### Black Objects (Low Reflectivity)
 Due to the Time-of-Flight (ToF) principle, S-series cameras are affected by the
