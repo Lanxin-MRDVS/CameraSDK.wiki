@@ -196,26 +196,105 @@ parameters with other configurations.
 
 
 
-### Configuration Index
-- **Indices 0-6:** Pre-made configuration sets.
-- **Indices 6-19:** Customizable sets.
-- **Note:** If using **IO** connection, only indices **0, 1, 2, 3** are available.
+### Zone Configuration
+Choose the [Algorithm parameters] index to apply different obstacle avoidance
+zones. [Algorithm parameters] are shown in Figure 10 in the blue box. The
+[Algorithm parameters] menu contains of index 0 to 19. Each index refers to
+a obstacle avoidance zone configuration set as shown in Figure 10 in the green
+box. Number 0 - 6 are seven ready-made obstacle avoidance zone configuration
+sets that you can choose, number 6 - 19 are the same configurations. You can
+modify each set yourself based on your need. (Note: If you use UDP, 485, API,
+CAN as the connection method, you can change index from 0-19, but if you use
+IO as the connection, you can only change index 0, 1, 2, 3.
+
+- Warning Distance: Represents the camera’s (deceleration) obstacle
+avoidance warning range of 2300. This equates to a distance of 1870
+mm from the camera (calculated as 2300 minus the camera position of
+430), as shown in Figure 17.
+- Alarm Distance : Represents the camera’s (stop) obstacle avoidance
+alarm range of 1200. This equates to a distance of 770 mm from the
+camera (calculated as 1200 minus the camera position of 430), as shown
+in Figure 17.
+- Masking Distance: Represents the camera’s masking range. This equatesto 20 mm from the camera position (calculated as 450 minus the camera
+position of 430), as shown in Figure 17.
+- Obstacle Avoidance Range Left (Y-Left): Indicates the obstacle
+detection range extending 500 mm to the left of the camera, as shown in
+Figure 15.
+- Obstacle Avoidance Range Right (Y-Right): Indicates the obstacle
+detection range extending 500 mm to the right of the camera, as shown
+in Figure 15.
+- Obstacle Avoidance Height (Z-Lower): Indicates the detection of
+obstacles within 10 mm below the installation height (ground level), as
+shown in Figure 16.
+- Obstacle Avoidance Height (Z-Upper): Indicates the camera’s de-
+tection of obstacles within 500 mm above the ground, as shown in Figure
+16.
 
 ---
 
-## 🛑 Troubleshooting
+## Networking
+
+(to be continued)
+---
+
+### Outputs
+- Indicates normal operation with no obstacles detected.
+- Indicates an obstacle detected within the warning zone (yellow box area).
+- Indicates an obstacle detected within the alarm zone (red box area).
+
+---
+### Backup and ynchronizing
+
+After configuring the parameters through the steps above, you can back up the
+avoidance.json file located in the software installation path \Tools\params\Current
+Camera ID\avoidance.json to quickly synchronize the obstacle avoidance pa-
+rameters across different cameras. To do this, simply start the camera, exe-
+cute the ”Load Configuration from File” command, select the backed-up avoid-
+ance.json file, and wait for the settings to be applied.
+
+---
+## Troubleshooting
 
 ### Black Objects (Low Reflectivity)
-- **Issue:** TOF cameras struggle with black surfaces (e.g., black pallets).
-- **Solution:** 
-  - Use **S2max** camera for better low-reflectivity performance.
-  - Add high-reflectivity markers (e.g., paint) to dark objects/forks.
+Due to the Time-of-Flight (ToF) principle, S-series cameras are affected by the
+reflectivity of black pallets. The S2max camera can achieve imaging within a
+2-meter range even with black pallets that have a 5% reflectivity rate. During
+debugging, you can also optimize the imaging of black pallets by adjusting the
+high integration time and low signal threshold via the host software. If black
+forks are present in the obstacle avoidance scenario, it is recommended to add
+high-reflectivity auxiliary markers at the fork tips for better detection, such as
+painting the front section of the forks with a different color.
 
 ### Low Ground Objects
-- **No Bounding Box:** Check the `Obstacle Avoidance Height (Z-Lower)` setting. Temporarily set it to `0` to test detection.
-- **Box Appears but No Output:** Verify the camera installation height configuration.
+Objects directly on the ground cannot be avoided. In obstacle avoidance ap-
+plications, we generally use the ground as the reference for extrinsic parameter
+configuration. If low obstacles on the ground fail to trigger obstacle avoidance,
+please refer to the following solutions:
 
-### Installation Interference
-- Ensure no protective film is on the lens.
-- Ensure no protective glass is installed over the lens.
-- Verify the mechanical structure does not block the FOV.
+- No bounding box around the obstacle in the point cloud: Verify
+whether the “Obstacle Avoidance Height (Z-Lower)” value is positive. If
+it is, temporarily set it to 0 to check if the obstacle can be detected and
+boxed. If it still fails, consider adjusting the camera’s installation height.
+
+- Bounding box appears but output remains 0: This issue may be
+caused by an incorrect camera installation height configuration. It is rec-
+ommended to adjust the camera’s installation height.
+
+### Obstacle Avoidance Parameters Not Taking Effect
+
+This issue typically occurs due to the following reasons:
+- The “Apply Settings” button was not clicked after configuring the param-
+eters.
+- Invalid parameters were modified, causing the settings to fail.
+- An unstable camera connection or disconnection resulted in a failure to
+deliver the parameters.
+
+###  Installation Structure Interference
+
+Camera data anomalies may occur under the following structural conditions:
+- Surrounding structures during installation obstruct the camera’s field of
+view (FOV).
+- Poor structural design places the camera too far back, causing FOV inter-
+ference.
+- The protective film on the camera lens has not been removed.
+- Additional protective glass has been installed over the camera lens.
