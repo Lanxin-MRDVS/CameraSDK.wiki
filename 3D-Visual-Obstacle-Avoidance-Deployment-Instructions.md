@@ -5,7 +5,7 @@
 
 ---
 
-## 📖 Introduction
+## Introduction
 
 Visual obstacle avoidance is a system developed by MRDVS. Based on its self-
 developed S-series camera system using TOF-based RGBD cameras, it inte-
@@ -23,6 +23,14 @@ possessing a degree of initiative and predictive capability.
 - Five operational modes with predictive capabilities
 
 ---
+## Connection settings
+
+- Before connecting the camera, please complete the following setup: The factory default IP address of the camera is 192.168.100.82. Ensure that your local network port (or Ethernet adapter) is configured to be in the same subnet before establishing a connection, as shown in Figure 3.1. 
+
+- Disable the firewall.
+
+- For more details, please see the 
+
 
 ## Application Examples
 
