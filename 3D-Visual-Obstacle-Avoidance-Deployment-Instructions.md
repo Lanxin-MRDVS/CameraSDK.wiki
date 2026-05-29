@@ -186,7 +186,7 @@ Use the mouse to manipulate the 3D view:
   <em>Figure 8: Rectangular obstacle avoidance zone </em>
 </p>
 
-### Step 2:
+### Step 2: Choose working mode
 When the camera is mounted on the front surface of the AGV, disable all other
 image displays and use only the point cloud to modify the camera parameters.
 Modify the camera orientation by changing the [Camera position (z)], [Camera
@@ -200,7 +200,7 @@ ground, for example shown as Figure 9.
   <em>Figure 9: Camera parameter configuration </em>
 </p>
 
-### Step 3: 
+### Step 3: Calibration
 Click the [Calib param] so that the program automatically fine-tune the camera
 parameters and ensures the possible error is corrected as shown in blue box in
 figure 10 and 11. Once the point cloud image and obstacle avoidance zone over-
