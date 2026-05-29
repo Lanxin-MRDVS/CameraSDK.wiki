@@ -64,19 +64,46 @@ camera installation height should not exceed 2 meters.
 - For more details about IP and Firewall configuration, please see the LxCameraViewer use manual at https://github.com/Lanxin-MRDVS/CameraSDK/wiki/LxCameraViewer-User-Manual 
 
 
-## Choose the right algorithm 
-Depending on your camera model, adjust the settings as follows:
+## Initial setup 
 
-| Camera Model | Algorithm Version |
-| :--- | :--- | 
-| **S10** | Obstacle Avoidance 1.0 | 
-| **S10 Pro** | Obstacle Avoidance 2.0 | 
+After completing the IP and Gateway configurations above, launch the LxCameraViewer again, and the software will automatically detect cameras on the current network segment. Click to open a camera, and the depth image and point cloud will be displayed automatically, as shown in Figure 3.
+
+<p align="center">
+<img width="1908" height="1021" alt="PixPin_2026-05-27_10-36-21" src="https://github.com/user-attachments/assets/b2614ba2-faea-40a6-9a3f-2eefa2faf8b1" />
+<br>
+  <em>Figure 3: LxCameraViewer Display</em>
+</p>
+
+
+For S10 cameras using Obstacle Avoidance 1.0, after opening the camera, click
+the [Basic] button on the top toolbar as shown in Figure 4. The basic camera
+settings will then appear in the status panel on the right, as shown in Figure 4.
+Scroll down and expand the 3D Settings and Filtering menus to adjust the cam-
+era parameters. The minimum amplitude in the filter settings is recommended
+to be set between 10 and 20. (Note for S10 Series: You only need to set the
+Glare Level in 3D Settings to 1; the minimum amplitude value does not need
+to be configured. When testing high-reflectivity objects, you can also turn the
+Glare value to 2 or 3 based on your needs.) For non-standard vehicle instal-
+lations and parameter configurations, please contact MRDVS technical support.
+
+<p align="center">
+<img width="1441" height="766" alt="Näyttökuva 2026-05-29 kello 12 13 56" src="https://github.com/user-attachments/assets/55a6def7-247f-4826-a4c5-7ab4dd2f7cc1" />
+<br>
+  <em>Figure 4: Initial setup</em>
+</p>
+
 
 > **Note:** For S10 Series, the minimum amplitude in filter settings does not need to be configured unless testing high-reflectivity objects.
 
 ---
 
 ## ⚙️ Algorithm Configuration
+
+Depending on your camera model, choose the right algorithm:
+| Camera Model | Algorithm Version |
+| :--- | :--- | 
+| **S10** | Obstacle Avoidance 1.0 | 
+| **S10 Pro** | Obstacle Avoidance 2.0 | 
 
 ### Step 1: Select Algorithm
 Click the **[Algorithm]** button in the toolbar:
