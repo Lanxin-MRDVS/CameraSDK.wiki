@@ -83,8 +83,7 @@ era parameters. The minimum amplitude in the filter settings is recommended
 to be set between 10 and 20. (Note for S10 Series: You only need to set the
 Glare Level in 3D Settings to 1; the minimum amplitude value does not need
 to be configured. When testing high-reflectivity objects, you can also turn the
-Glare value to 2 or 3 based on your needs.) For non-standard vehicle instal-
-lations and parameter configurations, please contact MRDVS technical support.
+Glare value to 2 or 3 based on your needs.) For non-standard vehicle installations and parameter configurations, please contact MRDVS technical support.
 
 <p align="center">
 <img width="1441" height="766" alt="Näyttökuva 2026-05-29 kello 12 13 56" src="https://github.com/user-attachments/assets/55a6def7-247f-4826-a4c5-7ab4dd2f7cc1" />
@@ -97,7 +96,7 @@ lations and parameter configurations, please contact MRDVS technical support.
 
 ---
 
-## ⚙️ Algorithm Configuration
+## Algorithm Configuration
 
 Depending on your camera model, choose the right algorithm:
 | Camera Model | Algorithm Version |
@@ -106,55 +105,96 @@ Depending on your camera model, choose the right algorithm:
 | **S10 Pro** | Obstacle Avoidance 2.0 | 
 
 ### Step 1: Select Algorithm
-Click the **[Algorithm]** button in the toolbar:
-- **S10 Cameras:** Select `[Avoid Obstacle]`.
-- **Other Models:** Select `[Avoid Obstacle 2.0]`.
+After completing the camera parameter configuration, click the [Algorithm] but-
+ton. The algorithm settings will appear in the status panel on the right, as shown
+in Figure 7. Select [Avoid Obstacle] for S10 cameras, and [Avoid Obstacle 2.0]
+for all other models. Please note that the version number is displayed only for
+[Avoid Obstacle 2.0]; it is not visible for [Avoid Obstacle 1.0].
 
 ### Step 2: Set Working Mode
-Choose based on your safety requirements:
+Set Working mode to [WORK FOREVER] or [KEEP HEARTBEAT] based on
+your need as shown in Figure 8.
+The [KEEP FOREVER] mode will establish a long-lasting SDK, TCP/UDP
+channel between LxCameraViewer and camera system, after the LxCamer-
+aViewer sends a startup command once to the camera system, the avoidance
+algorithm in the camera system will continue to run independently and out-
+putting data.
+The [KEEP HEARTBEAT] mode add a security confirmation mechanism. The
+LxCameraViewer not only has to send the start command, but also has to send alight-weight data package to the camera system every fixed time interval. After
+the camera receives the heart leap package, it will reply to the LxCameraViewer
+and tell it that the camera system is still alive, and continue to operate and output data. If the camera system hasn’t receive any heartbeat package from the
+LxCameraViewer in a fixed time interval, it will assume the connection is lost,
+and stop outputing data. Suppose the robot’s main control computer suddenly
+crashes, the program fails, or the network cable is accidentally unplugged, pre-
+venting LxCameraViewer from sending heartbeat packets. Once the camera
+stops receiving these heartbeats, it will assume that the ’brain’ has gone offline
+and proactively stop outputting obstacle avoidance data, thereby bringing the
+robot to a halt and preventing serious accidents.
 
-- **`WORK FOREVER`:** 
-  - Establishes a long-lasting connection.
-  - The algorithm runs independently after the startup command.
-- **`KEEP HEARTBEAT`:** 
-  - **Recommended for safety.** Requires periodic "heartbeat" signals.
-  - If the heartbeat stops (e.g., main control crashes), the camera stops outputting data, forcing the robot to halt.
+Note: The S10 camera does not support the fan-shaped obstacle avoidance zone
+type. Using it may cause deviations in the obstacle avoidance results
 
-### Step 3: View Control
+
+---
+
+##  Extrinsic Calibration
+
+Proper calibration ensures the point cloud aligns with the real world.
+
+### Key Parameters
+
+| Parameter | Value | Description |
+| :--- | :---: | :--- |
+| **Camera angle Roll** | 180 | Camera extrinsics: Roll angle. For a standard upright camera installation, the default value is 180. |
+| **Camera angle Pitch** | 90 | Camera extrinsics: Pitch angle. For a standard upright camera installation, the default value is 90. |
+| **Camera angle Yaw** | 90 | Camera extrinsics: Yaw angle. The default value is 90. |
+| **Camera Position (x)** | 430 | The forward/backward distance between the camera and the AMR, measured in millimeters. The default value is 430. |
+| **Camera Position (y)** | 0 | The left/right lateral offset of the camera relative to the AMR's centerline. Set this value to 0 if the camera is mounted exactly in the center. Measured in millimeters. |
+| **Camera Position (z)** | 120 | The vertical distance from the camera lens to the ground. Measured in millimeters. The default value is 120. |
+
+### Calibration Steps
+
+### Step 1: View Control
 Use the mouse to manipulate the 3D view:
 - **Left Click + Drag:** Rotate the view.
 - **Middle Click + Drag:** Move the focal point.
 - **Right Click + Drag / Wheel:** Zoom in/out.
 
+### Step 2:
+When the camera is mounted on the front surface of the AGV, disable all other
+image displays and use only the point cloud to modify the camera parameters.
+Modify the camera orientation by changing the [Camera position (z)], [Camera
+angle Roll], [Camera angle Pitch] and [Camera angle Yaw], so that the gound
+generated by point cloud image keeps as parallel as possible with the Coordinates
+ground, for example shown as Figure 10.
+
+### Step 3: 
+Click the [Calib param] so that the program automatically fine-tune the camera
+parameters and ensures the possible error is corrected as shown in blue box in
+figure 11 and 12. Once the point cloud image and obstacle avoidance zone over-
+laps correctly, click ”Send Parameters” to synchronize the extrinsic calibration
+parameters with other configurations.
+
+
+
+
 ---
 
-## 🛠️ Extrinsic Calibration
+## Obstacle Avoidance Zone Configuration
 
-Proper calibration ensures the point cloud aligns with the real world.
+### Parameter Definitions
 
-### Key Parameters
-| Parameter | Default Value | Description |
-| :--- | :--- | :--- |
-| **Camera angle Roll** | 180 | Default for upright installation. |
-| **Camera angle Pitch** | 90 | Default for upright installation. |
-| **Camera Position (x)** | 430 mm | Forward/backward distance from camera to AMR center. |
-| **Camera Position (z)** | 120 mm | Vertical distance from lens to ground. |
+| Parameter Name | Value | Parameter Definition |
+| :--- | :---: | :--- |
+| **Warning Distance (X-Far)** | 2000 | Obstacle avoidance range; distance from the vehicle center in the x-direction. Obstacles beyond this distance are considered safe; the area between Warning Distance x(Far) and Alarm Distance x(Medium) is treated as a warning zone for deceleration, displayed as a yellow area on the interface. Unit: mm. |
+| **Alarm Distance (X-Medium)** | 1500 | Obstacle avoidance range; distance from the vehicle center in the x-direction. Obstacles closer than this distance trigger an alarm and stop, displayed as a red area on the interface; the area between Alarm Distance x(Medium) and Warning Distance x(Near) is treated as an alarm zone for obstacle avoidance, displayed as a red area. Unit: mm. |
+| **Occlusion Distance (X-Near)** | 600 | Occlusion range; the area closer than Occlusion Distance x(Near) in the x-direction is a blind spot where obstacle avoidance is not possible. Unit: mm. |
+| **Avoidance Range Left (Y-Left)** | -810 | Obstacle avoidance range; distance to the left of the vehicle center in the y-direction. Unit: mm. |
+| **Avoidance Range Right (Y-Right)** | 1270 | Obstacle avoidance range; distance to the right of the vehicle center in the y-direction. Unit: mm. |
+| **Avoidance Range Bottom (Z-Bottom)** | 10 | Obstacle avoidance range; height from the ground. Points below this height are ignored. If set too low, it may cause false alarms due to ranging errors; if set too high, it may filter out larger ground obstacles leading to missed detections. Unit: mm. |
+| **Avoidance Height Top (Z-Top)** | 1500 | Obstacle avoidance range; height from the ground. Points above this height are ignored. Unit: mm. |
 
-### Calibration Steps
-1.  **Align Manually:** Using the point cloud display, adjust Roll, Pitch, and Position so the generated ground is parallel to the coordinate ground.
-2.  **Auto-Fine Tune:** Click **[Calib param]** to let the program automatically correct minor errors.
-3.  **Send Parameters:** Click "Send Parameters" to synchronize the settings.
 
----
-
-## 🚧 Obstacle Avoidance Zone Configuration
-
-Configure the detection zones to define how the robot reacts to obstacles.
-
-### Zone Definitions
-- **Warning Distance (Yellow):** Deceleration zone.
-- **Alarm Distance (Red):** Full stop zone.
-- **Occlusion Distance:** Blind spot (too close to detect).
 
 ### Configuration Index
 - **Indices 0-6:** Pre-made configuration sets.
