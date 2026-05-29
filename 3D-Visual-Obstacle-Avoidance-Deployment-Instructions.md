@@ -249,29 +249,52 @@ modify each set yourself based on your need. (Note: If you use UDP, 485, API,
 CAN as the connection method, you can change index from 0-19, but if you use
 IO as the connection, you can only change index 0, 1, 2, 3.
 
+<p align="center">
+<img width="1912" height="1029" alt="PixPin_2026-05-27_18-40-41" src="https://github.com/user-attachments/assets/aa89a431-f283-4eff-81e2-e6a9eca6cddf" />
+<br>
+  <em>Figure 12: Obstacle avoidance zone configuration </em>
+</p>
+
 - Warning Distance: Represents the camera’s (deceleration) obstacle
 avoidance warning range of 2300. This equates to a distance of 1870
 mm from the camera (calculated as 2300 minus the camera position of
-430), as shown in Figure 17.
+430), as shown in Figure 15.
 - Alarm Distance : Represents the camera’s (stop) obstacle avoidance
 alarm range of 1200. This equates to a distance of 770 mm from the
 camera (calculated as 1200 minus the camera position of 430), as shown
-in Figure 17.
+in Figure 15.
 - Masking Distance: Represents the camera’s masking range. This equatesto 20 mm from the camera position (calculated as 450 minus the camera
-position of 430), as shown in Figure 17.
+position of 430), as shown in Figure 15.
 - Obstacle Avoidance Range Left (Y-Left): Indicates the obstacle
 detection range extending 500 mm to the left of the camera, as shown in
-Figure 15.
+Figure 13.
 - Obstacle Avoidance Range Right (Y-Right): Indicates the obstacle
 detection range extending 500 mm to the right of the camera, as shown
-in Figure 15.
+in Figure 13.
 - Obstacle Avoidance Height (Z-Lower): Indicates the detection of
 obstacles within 10 mm below the installation height (ground level), as
-shown in Figure 16.
+shown in Figure 14.
 - Obstacle Avoidance Height (Z-Upper): Indicates the camera’s de-
 tection of obstacles within 500 mm above the ground, as shown in Figure
-16.
+14.
 
+<p align="center">
+<img width="542" height="548" alt="Näyttökuva 2026-05-28 kello 17 26 37" src="https://github.com/user-attachments/assets/81f85f0d-d862-4b29-b26e-b3d63a9eaf2d" />
+<br>
+  <em>Figure 13:  y left, y right </em>
+</p>
+
+<p align="center">
+<img width="547" height="533" alt="Näyttökuva 2026-05-28 kello 17 26 12" src="https://github.com/user-attachments/assets/ae072475-57ee-4971-9f75-c665048e1f25" />
+<br>
+  <em>Figure 14: on z, below z </em>
+</p>
+
+<p align="center">
+<img width="547" height="533" alt="Näyttökuva 2026-05-28 kello 17 26 12" src="https://github.com/user-attachments/assets/2adf7493-c94d-4c3e-863a-102fa1efa1a4" />
+<br>
+  <em>Figure 15: Distance </em>
+</p>
 ---
 
 ## Networking
