@@ -29,30 +29,37 @@ possessing a degree of initiative and predictive capability.
 
 - Disable the firewall.
 
-- For more details, please see the 
+- For more details about IP and Firewall configuration, please see the LxCameraViewer use manual at 
 
 
 ## Application Examples
 
 ### 1. Autonomous Guided Vehicle (AGV)
-As shown in the figure below, the camera on the autonomous guided vehicle
+As shown in Figure 1, the camera on the autonomous guided vehicle
 is installed relatively low. It is recommended to use an S10 series camera and
 install it on the front surface of the autonomous guided vehicle in the direction
 of movement. When designing the structure, care must be taken to ensure an
 unobstructed field of view.
 
+<p align="center">
 <img width="541" height="417" alt="Näyttökuva 2026-05-26 kello 16 00 29" src="https://github.com/user-attachments/assets/3d2ad932-317e-4baa-8dd2-10962eb381a9" />
+<br>
+  <em>Figure 1: Autonomous Guided Vehicle</em>
+</p>
 
 ### 2. Forklift
 For intelligent forklifts, the camera is installed at a higher position.
-As shown in Figure 2.2, the intelligent forklift camera is installed at a relatively
+As shown in Figure 2, the intelligent forklift camera is installed at a relatively
 high position. It is recommended to use an S10 series camera, mounted at a
 30°-55° downward angle to the forklift mast, so that the edge of the camera’s
 field of view is just above the front surface of the forklift. Furthermore, the
 camera installation height should not exceed 2 meters.
 
+<p align="center">
 <img width="765" height="570" alt="Näyttökuva 2026-05-26 kello 16 00 40" src="https://github.com/user-attachments/assets/606cfd4a-86b8-4c1c-a69d-22e98878c710" />
-
+<br>
+  <em>Figure 2: Forklift</em>
+</p>
 
 ---
 
