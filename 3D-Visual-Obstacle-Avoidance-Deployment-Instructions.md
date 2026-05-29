@@ -1,5 +1,3 @@
-# 🚀 3D Visual Obstacle Avoidance Deployment Instructions
-
 **Version:**  Obstacle avoidance 1.0 and Obstacle avoidance 2.0  
 **Author:** Junhao Shao (MRDVS), Ruiyang Liu (MRDVS) 
 **Contact:** [davidkuul2002@gmail.com]  
@@ -26,7 +24,7 @@ possessing a degree of initiative and predictive capability.
 
 ---
 
-## 🏭 Application Examples
+## Application Examples
 
 ### 1. Autonomous Guided Vehicle (AGV)
 As shown in the figure below, the camera on the autonomous guided vehicle
@@ -50,7 +48,7 @@ camera installation height should not exceed 2 meters.
 
 ---
 
-## 🔌 Camera Connection & Settings
+## Camera Connection & Settings
 
 Before connecting, ensure your local network port is in the same subnet as the camera's default IP.
 
