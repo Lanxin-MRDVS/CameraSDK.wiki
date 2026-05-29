@@ -237,13 +237,13 @@ tection of obstacles within 500 mm above the ground, as shown in Figure
 (to be continued)
 ---
 
-### Outputs
+## Outputs
 - Indicates normal operation with no obstacles detected.
 - Indicates an obstacle detected within the warning zone (yellow box area).
 - Indicates an obstacle detected within the alarm zone (red box area).
 
 ---
-### Backup and ynchronizing
+## Backup and ynchronizing
 
 After configuring the parameters through the steps above, you can back up the
 avoidance.json file located in the software installation path \Tools\params\Current
