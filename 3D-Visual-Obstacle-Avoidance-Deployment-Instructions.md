@@ -1,6 +1,5 @@
 **Version:**  Obstacle avoidance 1.0 and Obstacle avoidance 2.0  
-**Author:** Junhao Shao (MRDVS), Ruiyang Liu (MRDVS) 
-**Contact:** [davidkuul2002@gmail.com]  
+**Author:** Junhao Shao, Ruiyang Liu    
 **Date:** May 2026
 
 ---
