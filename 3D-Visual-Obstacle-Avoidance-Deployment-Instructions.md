@@ -60,12 +60,21 @@ camera installation height should not exceed 2 meters.
 
 The two algorithms share a same underlying architecture. They rely entirely on the camera's built-in computing power for localized processing, eliminating the need for external industrial PC resources. This lightweight design ensures real-time performance, making it perfectly suited for robot terminal. The universal features are as follows:
 
+-  Point Cloud Coordinate Transformation: By applying calibrated extrinsic parameters, the raw point cloud data captured by the camera is accurately transformed into the robot's coordinate system. This eliminates perspective deviations caused by the camera angle and ensures precise obstacle positioning.
+
+- Zone Intrusion Detection: Supports customizable detection zone models for obstacle avoidance, including rectangular bounding boxes and fan-shaped zones. These adaptable models cater to various operational scenarios such as straight-line navigation, turning, and wide-angle detection.
+
+- Tiered Obstacle Avoidance Signal Output: The system continuously monitors intrusion points within the target area in real time. Based on the detected obstacles, it outputs three levels of control signals via IO interfaces or other standard communication protocols. The unified signal definitions are:
+
+0: No obstacles detected; the robot proceeds normally.
+1: Minor/distant obstacle detected; the robot slows down.
+2: Close/proximity hazard detected; the robot executes an emergency stop.
 
 
 
 ---
 
-## 3. Connection settings
+##  Connection settings
 
 - Before connecting the camera, please complete the following setup: The factory default IP address of the camera is 192.168.100.82. Ensure that your local network port (or Ethernet adapter) is configured to be in the same subnet before establishing a connection. 
 
