@@ -294,11 +294,14 @@ tection of obstacles within 500 mm above the ground, as shown in Figure 14.
 <br>
   <em>Figure 15: Distance </em>
 </p>
+
+
 ---
 
 ## Networking
 
 (to be continued)
+
 ---
 
 ## Outputs
