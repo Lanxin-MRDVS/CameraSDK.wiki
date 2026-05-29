@@ -94,6 +94,16 @@ Glare value to 2 or 3 based on your needs.) For non-standard vehicle installatio
 
 > **Note:** For S10 Series, the minimum amplitude in filter settings does not need to be configured unless testing high-reflectivity objects.
 
+For S10 Pro cameras using Obstacle Avoidance 2.0, repeat the steps above.
+However, it is recommended to set the first exposure to 650 and the second
+exposure to 200, as shown in Figure 5.
+
+<p align="center">
+<img width="271" height="956" alt="PixPin_2026-05-29_09-44-26" src="https://github.com/user-attachments/assets/5b3cb57a-e216-4abc-89fc-228b98459fec" />
+<br>
+  <em>Figure 5: Initial setup for Obstacle Avoidance 2.0 </em>
+</p>
+
 ---
 
 ## Algorithm Configuration
@@ -111,9 +121,15 @@ in Figure 7. Select [Avoid Obstacle] for S10 cameras, and [Avoid Obstacle 2.0]
 for all other models. Please note that the version number is displayed only for
 [Avoid Obstacle 2.0]; it is not visible for [Avoid Obstacle 1.0].
 
+<p align="center">
+<img width="1918" height="1037" alt="PixPin_2026-05-27_15-07-35" src="https://github.com/user-attachments/assets/81a1d493-3f9c-4139-837b-dc77cf5fa6ba" />
+<br>
+  <em>Figure 7: Select right algorithm </em>
+</p>
+
 ### Step 2: Set Working Mode
 Set Working mode to [WORK FOREVER] or [KEEP HEARTBEAT] based on
-your need as shown in Figure 8.
+your need as shown in Figure 7.
 The [KEEP FOREVER] mode will establish a long-lasting SDK, TCP/UDP
 channel between LxCameraViewer and camera system, after the LxCamer-
 aViewer sends a startup command once to the camera system, the avoidance
@@ -134,6 +150,11 @@ robot to a halt and preventing serious accidents.
 Note: The S10 camera does not support the fan-shaped obstacle avoidance zone
 type. Using it may cause deviations in the obstacle avoidance results
 
+<p align="center">
+<img width="1917" height="1025" alt="PixPin_2026-05-27_10-16-12" src="https://github.com/user-attachments/assets/579c3d3d-69c1-4909-87a9-c8bdb7991c99" />
+<br>
+  <em>Figure 7: Select working mode </em>
+</p>
 
 ---
 
@@ -243,7 +264,7 @@ tection of obstacles within 500 mm above the ground, as shown in Figure
 - Indicates an obstacle detected within the alarm zone (red box area).
 
 ---
-## Backup and ynchronizing
+## Backup and synchronizing
 
 After configuring the parameters through the steps above, you can back up the
 avoidance.json file located in the software installation path \Tools\params\Current
