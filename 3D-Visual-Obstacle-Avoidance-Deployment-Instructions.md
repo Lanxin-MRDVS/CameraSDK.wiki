@@ -4,7 +4,7 @@
 
 ---
 
-## Introduction
+## 1. Introduction
 
 Visual obstacle avoidance is a system developed by MRDVS. Based on its self-
 developed S-series camera system using TOF-based RGBD cameras, it inte-
@@ -54,7 +54,7 @@ camera installation height should not exceed 2 meters.
 
 ---
 
-## Connection settings
+## 2. Connection settings
 
 - Before connecting the camera, please complete the following setup: The factory default IP address of the camera is 192.168.100.82. Ensure that your local network port (or Ethernet adapter) is configured to be in the same subnet before establishing a connection. 
 
@@ -105,7 +105,7 @@ exposure to 200, as shown in Figure 5.
 
 ---
 
-## Algorithm Configuration
+## 3. Algorithm Configuration
 
 Depending on your camera model, choose the right algorithm:
 | Camera Model | Algorithm Version |
@@ -157,7 +157,7 @@ type. Using it may cause deviations in the obstacle avoidance results
 
 ---
 
-##  Extrinsic Calibration
+##  4. Extrinsic Calibration
 
 Proper calibration ensures the point cloud aligns with the real world.
 
@@ -221,7 +221,7 @@ parameters with other configurations.
 
 ---
 
-## Obstacle Avoidance Zone Configuration
+## 5. Obstacle Avoidance Zone Configuration
 
 ### Parameter Definitions
 
@@ -297,19 +297,19 @@ tection of obstacles within 500 mm above the ground, as shown in Figure 14.
 
 ---
 
-## Networking
+## 6. Networking
 
 (to be continued)
 
 ---
 
-## Outputs
+## 7. Outputs
 - Indicates normal operation with no obstacles detected.
 - Indicates an obstacle detected within the warning zone (yellow box area).
 - Indicates an obstacle detected within the alarm zone (red box area).
 
 ---
-## Backup and synchronizing
+## 8. Backup and synchronizing
 
 After configuring the parameters through the steps above, you can back up the
 avoidance.json file located in the software installation path \Tools\params\Current
@@ -319,7 +319,7 @@ cute the ”Load Configuration from File” command, select the backed-up avoid-
 ance.json file, and wait for the settings to be applied.
 
 ---
-## Troubleshooting
+## 9. Troubleshooting
 
 ### Black Objects (Low Reflectivity)
 Due to the Time-of-Flight (ToF) principle, S-series cameras are affected by the
