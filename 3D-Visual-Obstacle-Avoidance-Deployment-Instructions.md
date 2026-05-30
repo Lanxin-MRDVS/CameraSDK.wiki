@@ -88,7 +88,7 @@ The two algorithms share a same underlying architecture. They rely entirely on t
 After completing the IP and Gateway configurations above, launch the LxCameraViewer again, and the software will automatically detect cameras on the current network segment. Click to open a camera, and the depth image and point cloud will be displayed automatically, as shown in Figure 3.
 
 <p align="center">
-<img width="2000" height="1021" alt="PixPin_2026-05-27_10-36-21" src="https://github.com/user-attachments/assets/b2614ba2-faea-40a6-9a3f-2eefa2faf8b1" />
+<img alt="PixPin_2026-05-27_10-36-21" src="https://github.com/user-attachments/assets/b2614ba2-faea-40a6-9a3f-2eefa2faf8b1" />
 <br>
   <em>Figure 3: LxCameraViewer Display</em>
 </p>
