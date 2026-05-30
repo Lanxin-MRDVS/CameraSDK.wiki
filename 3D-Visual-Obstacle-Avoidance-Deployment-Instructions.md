@@ -71,7 +71,42 @@ The two algorithms share a same underlying architecture. They rely entirely on t
      - 2: Close/proximity hazard detected; the robot executes an emergency stop.
 
 
+### New Upgrades in Obstacle avoidance 2.0
 
+The Obstacle Avoidance Algorithm 2.0 is fully backward-compatible with all core features of Version 1.0. To address the shortcomings of traditional point-cloud obstacle avoidance, which lacks clustering, object recognition, and scene adaptability, the version 2.0 introduces four major core functions, significantly enhancing the intelligence and safety of the robot's navigation.
+
+- Non-Semantic Object Clustering Detection: Version 1.0 could only detect intruding point clouds in the Obstacle avoidance zone, but unable to consolidate whether its scattered or continuous points. This often led to false triggers from single noise point and blurred obstacle contours. Version 2.0 introduces a non-semantic clustering algorithm that automatically identifies and groups spatially connected obstacle point clouds within a target area. It autonomously clusters these points, filters out separated individual noise points, and accurately calculates the bounding box for each independent obstacle. By outputting precise position and size information, the robot can now not only sense that there is an obstacle but also clearly determine where it is and how large it is.
+
+- DEMO-Level Ground Void Detection: Version 1.0 only supported the detection of protrusion obstacles and could not identify high-risk scenarios such as ground depressions, voids, or missing steps, posing safety issues during navigation. Version 2.0 introduces a ground integrity detection function (currently in DEMO stage). By analyzing point-cloud height difference features, it can accurately identify voids, deep pits, and depressed areas on the operating surface. When a high-risk void enters the detection zone, the system will automatically trigger an emergency stop (Signal 2). This addresses the limitation of traditional obstacle avoidance systems, which cannot defend against ground depression related dangers, making it highly suitable for outdoor operations and complex terrain scenarios.
+
+- Customizable Semantic Obstacle Avoidance Feature: Version 2.0 introduces AI semantic recognition capabilities powered by neural networks, supporting the deployment of customized detection models. Based on specific operational requirements, users can train and load designated object recognition models to accurately distinguish between different types of obstacles, such as pedestrians, vehicles, equipment, walls, and miscellaneous items—enabling targeted obstacle avoidance.
+Furthermore, the system can output precise bounding boxes for these semantically identified obstacles. This supports advanced strategies such as tiered obstacle avoidance and dynamic rerouting planning. Unlike Version 1.0's indiscriminate avoidance based solely on physical point clouds, this new capability significantly elevates the overall intelligence level of the robot.
+
+- Dynamic Parameter Configuration Capability: Version 1.0 Only supports wired configuration via LxCameraViewer on host computer. All obstacle avoidance parameters (such as detection zone size, trigger thresholds, and signal sensitivity) can only be modified when connected to the host computer. Real-time dynamic adjustments are not possible, resulting in low efficiency for scenario adaptation. On the other hand, Version 2.0 introduces a dynamic configuration feature that allows real-time online modification of various parameters without the need for a wired host computer. Users can dynamically adjust detection thresholds, zone ranges, and response logic based on the on-site operating environment, running speed, and specific scenario requirements. This enables rapid switching across multiple scenarios and significantly optimizes both configuration convenience and on-site adaptability.
+
+
+### III. Core Function Comparison table
+
+| Feature | Obstacle Avoidance Algorithm V1.0 | Obstacle Avoidance Algorithm V2.0 |
+| :--- | :--- | :--- |
+| **On-camera Computing** | Supported | Supported |
+| **Point Cloud to Robot Coordinate Transformation** | Supported | Supported |
+| **Rectangular/Fan-shaped Zone Detection** | Supported | Supported |
+| **3-Level Obstacle Avoidance Signal Output (0/1/2)** | Supported | Supported |
+| **Non-semantic Object Clustering + Bounding Box Output** | Not Supported | Supported |
+| **Ground Void Detection (DEMO Level)** | Not Supported | Supported |
+| **Customized Semantic Obstacle Recognition** | Not Supported | Supported (Requires Custom Model) |
+| **Parameter Configuration Mode** | Wired Configuration only | Online Dynamic Configuration is also supported |
+
+
+### Summary
+
+- Version 1.0: Suitable for standardized operation scenarios with flat roads, single types of obstacles, fixed working environments, and where only basic obstacle avoidance functions are required. It meets basic safety needs with lower costs and simple deployment.
+
+- Version 2.0: Designed for advanced operation scenarios featuring complex terrains, diverse obstacle types, and frequent scene switching. It is ideal for applications requiring precise recognition, anti-false-trigger capabilities, ground void danger prevention, and intelligent obstacle avoidance. Its safety, stability, and flexibility are comprehensively superior to Version 1.0.
+
+
+ 
 ---
 
 ##  Connection settings
