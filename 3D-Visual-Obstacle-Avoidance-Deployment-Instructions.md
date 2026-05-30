@@ -33,7 +33,7 @@ of movement. When designing the structure, care must be taken to ensure an
 unobstructed field of view.
 
 <p align="center">
-<img width="541" height="417" alt="Näyttökuva 2026-05-26 kello 16 00 29" src="https://github.com/user-attachments/assets/3d2ad932-317e-4baa-8dd2-10962eb381a9" />
+<img width="550" height="417" alt="Näyttökuva 2026-05-26 kello 16 00 29" src="https://github.com/user-attachments/assets/3d2ad932-317e-4baa-8dd2-10962eb381a9" />
 <br>
   <em>Figure 1: Autonomous Guided Vehicle</em>
 </p>
@@ -70,7 +70,7 @@ The two algorithms share a same underlying architecture. They rely entirely on t
      - 1: Minor/distant obstacle detected; the robot slows down.
      - 2: Close/proximity hazard detected; the robot executes an emergency stop.
 
-### Core functions supported by both 1.0 and 2.0
+
 
 ---
 
@@ -88,7 +88,7 @@ The two algorithms share a same underlying architecture. They rely entirely on t
 After completing the IP and Gateway configurations above, launch the LxCameraViewer again, and the software will automatically detect cameras on the current network segment. Click to open a camera, and the depth image and point cloud will be displayed automatically, as shown in Figure 3.
 
 <p align="center">
-<img width="1908" height="1021" alt="PixPin_2026-05-27_10-36-21" src="https://github.com/user-attachments/assets/b2614ba2-faea-40a6-9a3f-2eefa2faf8b1" />
+<img width="2000" height="1021" alt="PixPin_2026-05-27_10-36-21" src="https://github.com/user-attachments/assets/b2614ba2-faea-40a6-9a3f-2eefa2faf8b1" />
 <br>
   <em>Figure 3: LxCameraViewer Display</em>
 </p>
