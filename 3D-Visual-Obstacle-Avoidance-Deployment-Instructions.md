@@ -303,7 +303,7 @@ tection of obstacles within 500 mm above the ground, as shown in Figure 14.
 </p>
 
 <p align="center">
-<img width="542" height="548" alt="Näyttökuva 2026-05-28 kello 17 26 37" src="https://github.com/user-attachments/assets/54e27530-6892-4055-af3d-064b16fc8765" />
+<img alt="Näyttökuva 2026-05-28 kello 17 26 37" src="https://github.com/user-attachments/assets/54e27530-6892-4055-af3d-064b16fc8765" />
 <br>  
   <em>Figure 14: on z, below z </em>
 </p>
@@ -327,7 +327,7 @@ tection of obstacles within 500 mm above the ground, as shown in Figure 14.
 You can see the real-time outputs at Algorithm -> Algorithm output, shown in Figure 16. 
 
 <p align="center">
-<img width="1914" height="996" alt="PixPin_2026-05-29_16-26-25" src="https://github.com/user-attachments/assets/010ed1e6-5ee4-4180-9725-4e50572b9c0b" />
+<img alt="PixPin_2026-05-29_16-26-25" src="https://github.com/user-attachments/assets/010ed1e6-5ee4-4180-9725-4e50572b9c0b" />
 <br>
   <em>Figure 16: Output </em>
 </p>
