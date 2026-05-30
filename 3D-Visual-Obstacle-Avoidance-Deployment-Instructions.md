@@ -85,7 +85,7 @@ Furthermore, the system can output precise bounding boxes for these semantically
 - Dynamic Parameter Configuration Capability: Version 1.0 Only supports wired configuration via LxCameraViewer on host computer. All obstacle avoidance parameters (such as detection zone size, trigger thresholds, and signal sensitivity) can only be modified when connected to the host computer. Real-time dynamic adjustments are not possible, resulting in low efficiency for scenario adaptation. On the other hand, Version 2.0 introduces a dynamic configuration feature that allows real-time online modification of various parameters without the need for a wired host computer. Users can dynamically adjust detection thresholds, zone ranges, and response logic based on the on-site operating environment, running speed, and specific scenario requirements. This enables rapid switching across multiple scenarios and significantly optimizes both configuration convenience and on-site adaptability.
 
 
-### III. Core Function Comparison table
+### Core Function Comparison table
 
 | Feature | Obstacle Avoidance Algorithm V1.0 | Obstacle Avoidance Algorithm V2.0 |
 | :--- | :--- | :--- |
