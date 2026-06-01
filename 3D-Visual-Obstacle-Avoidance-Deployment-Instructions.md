@@ -356,6 +356,22 @@ tection of obstacles within 500 mm above the ground, as shown in Figure 14.
 
 Here we used NetAssist as the communication configuration tool
 
+### API Communication
+
+The API  Communication supports various environments including Windows, Linux, and ARM, as well as programming languages such as C++, C#, Java, ROS1, and ROS2. 
+
+For Windows, once the host computer software is installed, the files of Software Development Kit and example source code can be found in the installation directory (e.g., D:\Program Files\Lanxin-MRDVS). For Linux environments, please contact MRDVS technical support or download the SDK from the official website.
+
+Directory Overview:
+- Document: Contains the user manuals for the SDK and host computer software.
+- FirmWare: Directory for storing camera firmware packages.
+- Sample: Contains the source code for sample projects. Select the appropriate example based on your development environment.
+- SDK: Directory containing the SDK library files. You can configure the environment variables according to your development needs.
+- For obstacle avoidance applications, please refer to the obstacle avoidance API source code located at: Sample/C/application_obstacled.
+
+
+
+
 ### UDP Communication
 
 Definition of the UDP Hex Data Packets Sent by the Obstacle Avoidance System:
