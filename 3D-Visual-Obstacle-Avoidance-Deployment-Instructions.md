@@ -358,7 +358,7 @@ Here we used NetAssist as the communication configuration tool
 
 ### UDP Communication
 
-Definition of the Hex Data Packets Sent by the Obstacle Avoidance System:
+Definition of the UDP Hex Data Packets Sent by the Obstacle Avoidance System:
 
 
 
@@ -398,6 +398,24 @@ Definition of the Hex Data Packets Sent by the Obstacle Avoidance System:
 
 - If the camera IP has been changed, use: Camera IP:6688; taking changing from parameter 19 to parameter 0 as an example, click to send the No. 5 data. The sign of a successful setting is that the 5th byte changes from 0x13 (parameter 19) to 0x00 (parameter 0), as shown in the figure below.
 
+
+### TCP Communication
+
+Definition of the TCP Hex Data Packets Sent by the Obstacle Avoidance System:
+
+
+| ID | Transmission Direction | Message | Obstacle Avoidance Result |
+| :--- | :--- | :--- | :--- |
+| 1 | Camera -> Body | `ACED0410XX000000` | No Obstacle, XX represents the current obstacle avoidance parameter |
+| 2 | | `ACED0410XX000001` | Warning Deceleration |
+| 3 | | `ACED0410XX000002` | Alarm Stop |
+| 4 | Body -> Camera | `ACED041A00000000` | Obstacle Avoidance Parameter 0 |
+| 5 | | `ACED041A00000001` | Obstacle Avoidance Parameter 1 |
+| 6 | | `ACED041A00000002` | Obstacle Avoidance Parameter 2 |
+| 7 | | `ACED041A00000003` | Obstacle Avoidance Parameter 3 |
+| 8 | | ... | (and so on up to Parameter 19) |
+| 9 | Body -> Camera | `ACED041B00000000` | Set Current Parameter as Default |
+| 10 | Camera -> Body | `ACED041B00000001` | Default Parameter Set Successfully |
 
 ---
 
