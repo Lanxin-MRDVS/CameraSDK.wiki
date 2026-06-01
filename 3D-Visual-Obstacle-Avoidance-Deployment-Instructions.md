@@ -417,6 +417,22 @@ Definition of the TCP Hex Data Packets Sent by the Obstacle Avoidance System:
 | 9 | Body -> Camera | `ACED041B00000000` | Set Current Parameter as Default |
 | 10 | Camera -> Body | `ACED041B00000001` | Default Parameter Set Successfully |
 
+- Step 1: Before using TCP communication, you need to confirm whether the currently used obstacle avoidance area has been set on the LxCameraViewer.
+
+- Step 2: Open the communication configuration tool, fill in the camera IP address shown in LxCameraViewer into the remote host section, and default port number 6688 into the Remote host section. As shown in Figure 19. 
+
+
+-Step 3: Select hexadecimal format for both sending and receiving data, and then click Connect to start the communication. After establishing the TCP connection, obstacle avoidance results will be sent automatically, and the sending frequency is related to the current image frame rate. After modifying parameters, you can confirm whether the modification is successful through the message sent from the camera to the body; the 'XX' in the No. 1 message represents the current parameter.
+
+<p align="center">
+<img alt="PixPin_2026-06-01_07-49-47" src="https://github.com/user-attachments/assets/1539ddfc-730d-47a0-bee8-12bbee6750b7" />
+
+<em>Figure 19: TCP Connection</em>
+</p>
+
+- Parameters set via TCP remain effective until the camera is restarted, unless the power is cut off or other communication methods are used to modify them. If you want the parameters to remain effective after a power cycle, you can use the No. 10 message to save them as default parameters. The function of saving as default parameters is unique to TCP communication and is not supported by CAN or RS485.
+
+
 ---
 
 ## 8. Outputs
