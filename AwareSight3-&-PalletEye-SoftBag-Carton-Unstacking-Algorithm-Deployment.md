@@ -5,10 +5,19 @@ AwareSight3 （or so called AW3） is an application management platform designe
 
 ## Interface overview
 
-The overall interface of the AW3 platform is primarily divided into four major functional sections: 1. Connection Management section; 2. Parameter Configuration section; 3. Display Configuration section ; and 4. Visualization section. These sections operate independently yet work in synergy, covering the full operational workflow of device access, parameter configuration, visual observation, and algorithm execution (as shown in Figure 1).
+The overall interface of the AW3 platform is primarily divided into four major functional sections: 1. Connection Management Section; 2. Parameter Configuration Section; 3. Display Configuration Section ; and 4. Visualization Section. These sections operate independently yet work in synergy, covering the full operational workflow of device access, parameter configuration, visual observation, and algorithm execution (as shown in Figure 1).
 
 <p align= “center”>
 <img alt="PixPin_2026-06-01_10-40-42" src="https://github.com/user-attachments/assets/ad3c08cf-d85c-40c1-b935-9b1b1934ab76" />
 <br>
-   <em> Figure 1：Interface overview</em>
-/p>
+   <em> Figure 1：Interface overview </em>
+</p>
+
+
+- Connection Management Section: 
+
+- Parameter Configuration Section: 
+
+- Display Configuration Section: 
+
+- Visualization Section: 
