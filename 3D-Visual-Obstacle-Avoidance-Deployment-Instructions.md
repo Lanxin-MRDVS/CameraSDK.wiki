@@ -385,7 +385,7 @@ Definition of the Hex Data Packets Sent by the Obstacle Avoidance System:
 </p>
 
 
-- Step 2: Enter the camera's IP address (as shown in LxCameraViewer) followed by the port number 6688 into the Remote section of the communication configuration tool (refer to the blue box in Figure 18). Next, input the initial hex data package (as shown in the red box). For the initial communication, send the No. 4 command to establish a UDP connection. Once the connection is established, obstacle avoidance results will be transmitted automatically at a frequency matching the current image frame rate. After modifying any parameters, you can verify the changes by checking the message sent from the camera to the device—note that the XX in the No. 1 message represents the current parameter.
+- Step 2: Enter the camera's IP address (as shown in LxCameraViewer) followed by the port number 6688 into the Remote section of the communication configuration tool (refer to the red box in Figure 18). Next, input the initial hex data package (as shown in the blue box). For the initial communication, send the No. 4 command to establish a UDP connection. Once the connection is established, obstacle avoidance results will be transmitted automatically at a frequency matching the current image frame rate. After modifying any parameters, you can verify the changes by checking the message sent from the camera to the device—note that the XX in the No. 1 message represents the current parameter.
 
 <p align="center">
 <img alt="PixPin_2026-06-01_05-29-20" src="https://github.com/user-attachments/assets/3a0411e4-8556-4deb-9108-f3a9102c79ab" />
