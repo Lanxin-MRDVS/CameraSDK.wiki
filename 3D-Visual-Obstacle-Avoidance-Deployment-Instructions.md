@@ -354,7 +354,50 @@ tection of obstacles within 500 mm above the ground, as shown in Figure 14.
 
 ## 7. Networking
 
-(to be continued)
+Here we used NetAssist as the communication configuration tool
+
+### UDP Communication
+
+Definition of the Hex Data Packets Sent by the Obstacle Avoidance System:
+
+
+
+| No. | Transmission Direction | Message | Obstacle Avoidance Result |
+| :--- | :--- | :--- | :--- |
+| 1 | Camera -> Device | `ACED0410XX000000` | No Obstacle, XX represents current obstacle avoidance parameter |
+| 2 | | `ACED0410XX000001` | Warning Deceleration |
+| 3 | | `ACED0410XX000002` | Alarm Stop |
+| 4 | Device -> Camera | `ACED040000000000` | Establish UDP Connection |
+| 5 | | `ACED041A00000000` | Obstacle Avoidance Parameter 0 |
+| 6 | | `ACED041A00000001` | Obstacle Avoidance Parameter 1 |
+| 7 | | `ACED041A00000002` | Obstacle Avoidance Parameter 2 |
+| 8 | | `ACED041A00000003` | Obstacle Avoidance Parameter 3 |
+| 9 | | ... | (and so on up to Parameter 19) |
+| 10 | Device -> Camera | `ACED041B00000000` | Set Current Parameter as Default Parameter |
+| 11 | Camera -> Device | `ACED041B00000001` | Default Parameter Set Successfully |
+
+
+- Step 1: When connecting via UDP, use the communication configuration tool to test the communication with the camera, and select hexadecimal format for both sending and receiving data. Open the LxCameraViewer, make sure the Local Host port in the communication configuration tool is set to 6688(Communication port that camera system use as default). Then click Open. 
+
+<p align="center">
+<img alt="PixPin_2026-06-01_05-29-59" src="https://github.com/user-attachments/assets/f6168daf-4f59-4f8a-b3c8-5e22c17a3f79" />
+<em>Figure 17: Local Host port in communication configuration tool</em>
+</p>
+
+
+- Step 2: Enter the camera's IP address (as shown in LxCameraViewer) followed by the port number 6688 into the Remote section of the communication configuration tool (refer to the blue box in Figure 18). Next, input the initial hex data package (as shown in the red box). For the initial communication, send the No. 4 command to establish a UDP connection. Once the connection is established, obstacle avoidance results will be transmitted automatically at a frequency matching the current image frame rate. After modifying any parameters, you can verify the changes by checking the message sent from the camera to the device—note that the XX in the No. 1 message represents the current parameter.
+
+<p align="center">
+<img alt="PixPin_2026-06-01_05-29-20" src="https://github.com/user-attachments/assets/3a0411e4-8556-4deb-9108-f3a9102c79ab" />
+<em>Figure 18: Send initial communication package</em>
+</p>
+
+
+
+- Step 3: The parameters set via communication configuration tool remain effective until the camera is restarted, unless the power is cut off or they are modified using other communication methods. If you want the settings to persist after a power cycle, you can use the No. 10 message to save them as default parameters. Saving as default parameters is a feature unique to UDP communication; CAN and 485 (do not support this).
+
+- Set the local host address and local host port, then click 'Open'; the remote host is the camera, fill in the camera's IP and port: 192.168.100.12:6688. If the camera IP has been changed, use: Camera IP:6688; taking changing from parameter 19 to parameter 0 as an example, click to send the No. 5 data. The sign of a successful setting is that the 5th byte changes from 0x13 (parameter 19) to 0x00 (parameter 0), as shown in the figure below.
+
 
 ---
 
