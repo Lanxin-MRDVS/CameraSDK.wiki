@@ -471,55 +471,33 @@ You can see the real-time outputs at Algorithm -> Algorithm output, shown in Fig
 ## 9. Backup and synchronizing
 
 After configuring the parameters through the steps above, you can back up the
-avoidance.json file located in the software installation path \Tools\params\Current
-Camera ID\avoidance.json to quickly synchronize the obstacle avoidance pa-
-rameters across different cameras. To do this, simply start the camera, exe-
-cute the ”Load Configuration from File” command, select the backed-up avoid-
-ance.json file, and wait for the settings to be applied.
+avoidance.json file located in the software installation path \Tools\params\Current Camera ID\avoidance.json to quickly synchronize the obstacle avoidance parameters across different cameras. To do this, simply start the camera, execute the ”Load Configuration from File” command, select the backed up avoidance.json file, and wait for the settings to be applied.
 
 ---
 ## 10. Troubleshooting
 
 ### Black Objects (Low Reflectivity)
-Due to the Time-of-Flight (ToF) principle, S-series cameras are affected by the
-reflectivity of black pallets. The S2max camera can achieve imaging within a
-2-meter range even with black pallets that have a 5% reflectivity rate. During
-debugging, you can also optimize the imaging of black pallets by adjusting the
-high integration time and low signal threshold via the host software. If black
-forks are present in the obstacle avoidance scenario, it is recommended to add
-high-reflectivity auxiliary markers at the fork tips for better detection, such as
-painting the front section of the forks with a different color.
+Due to the Time-of-Flight (ToF) principle, S-series cameras are affected by the reflectivity of black pallets. The S2max camera can achieve imaging within a 2-meter range even with black pallets that have a 5% reflectivity rate. During configuration, you can also optimize the imaging of black pallets by adjusting the high integration time and low signal threshold via the host software. If black forks are present in the obstacle avoidance scenario, it is recommended to add high-reflectivity auxiliary markers at the fork tips for better detection, such as painting the front section of the forks with a different color.
 
 ### Low Ground Objects
-Objects directly on the ground cannot be avoided. In obstacle avoidance ap-
-plications, we generally use the ground as the reference for extrinsic parameter
-configuration. If low obstacles on the ground fail to trigger obstacle avoidance,
-please refer to the following solutions:
+Objects directly on the ground cannot be avoided. In obstacle avoidance applications, we generally use the ground as the reference for extrinsic parameter configuration. If low obstacles on the ground fail to trigger obstacle avoidance, please refer to the following solutions:
 
 - No bounding box around the obstacle in the point cloud: Verify
-whether the “Obstacle Avoidance Height (Z-Lower)” value is positive. If
-it is, temporarily set it to 0 to check if the obstacle can be detected and
-boxed. If it still fails, consider adjusting the camera’s installation height.
+whether the “Obstacle Avoidance Height (Z-Lower)” value is positive. If it is, temporarily set it to 0 to check if the obstacle can be detected and boxed. If it still fails, consider adjusting the camera’s installation height.
 
-- Bounding box appears but output remains 0: This issue may be
-caused by an incorrect camera installation height configuration. It is rec-
-ommended to adjust the camera’s installation height.
+- Bounding box appears but output remains 0: This issue may be caused by an incorrect camera installation height configuration. It is recommended to adjust the camera’s installation height.
 
 ### Obstacle Avoidance Parameters Not Taking Effect
 
 This issue typically occurs due to the following reasons:
-- The “Apply Settings” button was not clicked after configuring the param-
-eters.
+- The “Apply Settings” button was not clicked after configuring the parameters.
 - Invalid parameters were modified, causing the settings to fail.
-- An unstable camera connection or disconnection resulted in a failure to
-deliver the parameters.
+- An unstable camera connection or disconnection resulted in a failure to deliver the parameters.
 
 ###  Installation Structure Interference
 
 Camera data anomalies may occur under the following structural conditions:
-- Surrounding structures during installation obstruct the camera’s field of
-view (FOV).
-- Poor structural design places the camera too far back, causing FOV inter-
-ference.
+- Surrounding structures during installation obstruct the camera’s field of view (FOV).
+- Poor structural design places the camera too far back, causing FOV interference.
 - The protective film on the camera lens has not been removed.
 - Additional protective glass has been installed over the camera lens.
