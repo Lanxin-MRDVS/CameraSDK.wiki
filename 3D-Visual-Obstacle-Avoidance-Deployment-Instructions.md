@@ -397,7 +397,7 @@ Definition of the UDP Hex Data Packets Sent by the Obstacle Avoidance System:
 
 <p align="center">
 <img alt="PixPin_2026-06-01_05-29-59" src="https://github.com/user-attachments/assets/f6168daf-4f59-4f8a-b3c8-5e22c17a3f79" />
-<em>Figure 17: Local Host port in communication configuration tool</em>
+<em>Figure 16: Local Host port in communication configuration tool</em>
 </p>
 
 
@@ -405,7 +405,7 @@ Definition of the UDP Hex Data Packets Sent by the Obstacle Avoidance System:
 
 <p align="center">
 <img alt="PixPin_2026-06-01_05-29-20" src="https://github.com/user-attachments/assets/3a0411e4-8556-4deb-9108-f3a9102c79ab" />
-<em>Figure 18: Send initial communication package</em>
+<em>Figure 17: Send initial communication package</em>
 </p>
 
 
@@ -443,7 +443,7 @@ Definition of the TCP Hex Data Packets Sent by the Obstacle Avoidance System:
 <p align="center">
 <img alt="PixPin_2026-06-01_07-49-47" src="https://github.com/user-attachments/assets/1539ddfc-730d-47a0-bee8-12bbee6750b7" />
 
-<em>Figure 19: TCP Connection</em>
+<em>Figure 18: TCP Connection</em>
 </p>
 
 - Parameters set via TCP remain effective until the camera is restarted, unless the power is cut off or other communication methods are used to modify them. If you want the parameters to remain effective after a power cycle, you can use the No. 10 message to save them as default parameters. The function of saving as default parameters is unique to TCP communication and is not supported by CAN or RS485.
@@ -457,7 +457,7 @@ You can see the real-time outputs at Algorithm -> Algorithm output, shown in Fig
 <p align="center">
 <img alt="PixPin_2026-05-29_16-26-25" src="https://github.com/user-attachments/assets/010ed1e6-5ee4-4180-9725-4e50572b9c0b" />
 <br>
-  <em>Figure 16: Output </em>
+  <em>Figure 19: Output </em>
 </p>
 
 
