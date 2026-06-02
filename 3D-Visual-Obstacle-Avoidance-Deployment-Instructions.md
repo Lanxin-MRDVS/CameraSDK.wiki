@@ -346,7 +346,7 @@ tection of obstacles within 500 mm above the ground, as shown in Figure 14.
 
 ## 7. Networking
 
-Here, we used NetAssist as the communication configuration tool. You can download it from https://www.cmsoft.cn/resource/102.html
+Here, we used NetAssist as the communication configuration tool. You can download it from https://www.cmsoft.cn/resource/102.html，as shown in Figure 16. 
 
 You can also use NetAssistant from https://github.com/luokyme/NetAssistant, which includes English documentation, but it has not been tested with this instruction.
 
