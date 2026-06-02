@@ -228,7 +228,7 @@ Use the mouse to manipulate the 3D view:
 - **Right Click + Drag / Wheel:** Zoom in/out.
 
 <p align="center">
-<img width="20%" height="20%" alt="PixPin_2026-05-27_10-23-14" src="https://github.com/user-attachments/assets/21cc2c04-9798-4e02-9f52-23a28b2009a7" />
+<img width="50%" height="50%" alt="PixPin_2026-05-27_10-23-14" src="https://github.com/user-attachments/assets/21cc2c04-9798-4e02-9f52-23a28b2009a7" />
 <br>
   <em>Figure 8: Rectangular obstacle avoidance zone </em>
 </p>
@@ -324,19 +324,19 @@ shown in Figure 14.
 tection of obstacles within 500 mm above the ground, as shown in Figure 14.
 
 <p align="center">
-<img width="20%" height="20%" alt="Näyttökuva 2026-05-28 kello 17 26 23" src="https://github.com/user-attachments/assets/d89a898f-fa76-4247-abbb-24d74f684323" />
+<img width="50%" height="50%" alt="Näyttökuva 2026-05-28 kello 17 26 23" src="https://github.com/user-attachments/assets/d89a898f-fa76-4247-abbb-24d74f684323" />
 <br>
   <em>Figure 13:  y left, y right </em>
 </p>
 
 <p align="center">
-<img width="20%" height="20%" alt="Näyttökuva 2026-05-28 kello 17 26 37" src="https://github.com/user-attachments/assets/54e27530-6892-4055-af3d-064b16fc8765" />
+<img width="50%" height="50%" alt="Näyttökuva 2026-05-28 kello 17 26 37" src="https://github.com/user-attachments/assets/54e27530-6892-4055-af3d-064b16fc8765" />
 <br>  
   <em>Figure 14: on z, below z </em>
 </p>
 
 <p align="center">
-<img width="20%" height="20%" alt="Näyttökuva 2026-05-28 kello 17 26 12" src="https://github.com/user-attachments/assets/2adf7493-c94d-4c3e-863a-102fa1efa1a4" />
+<img width="50%" height="50%" alt="Näyttökuva 2026-05-28 kello 17 26 12" src="https://github.com/user-attachments/assets/2adf7493-c94d-4c3e-863a-102fa1efa1a4" />
 <br>
   <em>Figure 15: Distance </em>
 </p>
