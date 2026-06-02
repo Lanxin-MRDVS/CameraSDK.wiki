@@ -171,14 +171,14 @@ Depending on your camera model, choose the right algorithm:
 ### Step 1: Select Algorithm
 After completing the camera parameter configuration, click the [Algorithm] but-
 ton. The algorithm settings will appear in the status panel on the right, as shown
-in Figure 7. Select [Avoid Obstacle] for S10 cameras, and [Avoid Obstacle 2.0]
+in Figure 6. Select [Avoid Obstacle] for S10 cameras, and [Avoid Obstacle 2.0]
 for all other models. Please note that the version number is displayed only for
 [Avoid Obstacle 2.0]; it is not visible for [Avoid Obstacle 1.0].
 
 <p align="center">
 <img alt="PixPin_2026-05-27_15-07-35" src="https://github.com/user-attachments/assets/81a1d493-3f9c-4139-837b-dc77cf5fa6ba" />
 <br>
-  <em>Figure 7: Select right algorithm </em>
+  <em>Figure 6: Select right algorithm </em>
 </p>
 
 ### Step 2: Set Working Mode
@@ -294,7 +294,7 @@ parameters with other configurations.
 
 ### Zone Configuration
 Choose the [Algorithm parameters] index to apply different obstacle avoidance
-zones. [Algorithm parameters] are shown in Figure 10 in the blue box. The
+zones. [Algorithm parameters] are shown in Figure 12 in the blue box. The
 [Algorithm parameters] menu contains of index 0 to 19. Each index refers to
 a obstacle avoidance zone configuration set as shown in Figure 10 in the green
 box. Number 0 - 6 are seven ready-made obstacle avoidance zone configuration
@@ -401,7 +401,7 @@ Definition of the UDP Hex Data Packets Sent by the Obstacle Avoidance System:
 </p>
 
 
-- Step 2: Enter the camera's IP address (as shown in LxCameraViewer) followed by the port number 6688 into the Remote section of the communication configuration tool (refer to the red box in Figure 18). Next, input the initial hex data package (as shown in the blue box). For the initial communication, send the No. 4 command to establish a UDP connection. Once the connection is established, obstacle avoidance results will be transmitted automatically at a frequency matching the current image frame rate. After modifying any parameters, you can verify the changes by checking the message sent from the camera to the device—note that the XX in the No. 1 message represents the current parameter.
+- Step 2: Enter the camera's IP address (as shown in LxCameraViewer) followed by the port number 6688 into the Remote section of the communication configuration tool (refer to the red box in Figure 17). Next, input the initial hex data package (as shown in the blue box). For the initial communication, send the No. 4 command to establish a UDP connection. Once the connection is established, obstacle avoidance results will be transmitted automatically at a frequency matching the current image frame rate. After modifying any parameters, you can verify the changes by checking the message sent from the camera to the device—note that the XX in the No. 1 message represents the current parameter.
 
 <p align="center">
 <img alt="PixPin_2026-06-01_05-29-20" src="https://github.com/user-attachments/assets/3a0411e4-8556-4deb-9108-f3a9102c79ab" />
@@ -435,14 +435,13 @@ Definition of the TCP Hex Data Packets Sent by the Obstacle Avoidance System:
 
 - Step 1: Before using TCP communication, you need to confirm whether the currently used obstacle avoidance area has been set on the LxCameraViewer.
 
-- Step 2: Open the communication configuration tool, fill in the camera IP address shown in LxCameraViewer into the remote host section, and default port number 6688 into the Remote host section. As shown in Figure 19. 
+- Step 2: Open the communication configuration tool, fill in the camera IP address shown in LxCameraViewer into the remote host section, and default port number 6688 into the Remote host section. As shown in Figure 18. 
 
 
 - Step 3: Select hexadecimal format for both sending and receiving data, and then click Connect to start the communication. After establishing the TCP connection, obstacle avoidance results will be sent automatically, and the sending frequency is related to the current image frame rate. After modifying parameters, you can confirm whether the modification is successful through the message sent from the camera to the body; the 'XX' in the No. 1 message represents the current parameter.
 
 <p align="center">
 <img alt="PixPin_2026-06-01_07-49-47" src="https://github.com/user-attachments/assets/1539ddfc-730d-47a0-bee8-12bbee6750b7" />
-
 <em>Figure 18: TCP Connection</em>
 </p>
 
@@ -452,7 +451,7 @@ Definition of the TCP Hex Data Packets Sent by the Obstacle Avoidance System:
 ---
 
 ## 8. Outputs
-You can see the real-time outputs at Algorithm -> Algorithm output, shown in Figure 16. 
+You can see the real-time outputs at Algorithm -> Algorithm output, shown in Figure 19. 
 
 <p align="center">
 <img alt="PixPin_2026-05-29_16-26-25" src="https://github.com/user-attachments/assets/010ed1e6-5ee4-4180-9725-4e50572b9c0b" />
