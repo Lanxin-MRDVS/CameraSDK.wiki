@@ -148,7 +148,7 @@ However, it is recommended to set the first exposure to 650 and the second
 exposure to 200, as shown in Figure 5.
 
 <p align="center">
-<img alt="PixPin_2026-05-29_09-44-26" src="https://github.com/user-attachments/assets/5b3cb57a-e216-4abc-89fc-228b98459fec" />
+<img width="50%" height="50%" alt="PixPin_2026-05-29_09-44-26" src="https://github.com/user-attachments/assets/5b3cb57a-e216-4abc-89fc-228b98459fec" />
 <br>
   <em>Figure 5: Initial setup for Obstacle Avoidance 2.0 </em>
 </p>
