@@ -104,7 +104,7 @@ Furthermore, the system can output precise bounding boxes for these semantically
  
 ---
 
-##  Connection settings
+##  3. Connection settings
 
 - Before connecting the camera, please complete the following setup: The factory default IP address of the camera is 192.168.100.82. Ensure that your local network port (or Ethernet adapter) is configured to be in the same subnet before establishing a connection. 
 
