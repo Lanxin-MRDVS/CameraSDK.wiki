@@ -1,4 +1,4 @@
-**Version:**  Obstacle avoidance 1.0 and Obstacle avoidance 2.0  
+**Version:**  1.1
 **Author:** Junhao Shao, Ruiyang Liu    
 **Date:** May 2026
 
