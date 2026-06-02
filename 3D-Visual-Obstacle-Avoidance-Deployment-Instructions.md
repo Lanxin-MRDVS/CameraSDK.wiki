@@ -6,11 +6,7 @@
 
 ## 1. Introduction
 
-Visual obstacle avoidance is a system developed by MRDVS. Based on its self-
-developed S-series camera system using TOF-based RGBD cameras, it integrates deep learning and traditional 3D vision algorithms to create a precise,
-real-time obstacle avoidance system suitable for diverse scenarios. This system
-is configurable on a single device and can be used in multi-device collaboration,
-possessing a degree of initiative and predictive capability.
+Visual obstacle avoidance is a system developed by MRDVS. Based on its self-developed S-series camera system using TOF-based RGBD cameras, it integrates deep learning and traditional 3D vision algorithms to create a precise, real-time obstacle avoidance system suitable for diverse scenarios. This system is configurable on a single device and can be used in multi-device collaboration, possessing a degree of initiative and predictive capability.
 
 
 **Key Features:**
