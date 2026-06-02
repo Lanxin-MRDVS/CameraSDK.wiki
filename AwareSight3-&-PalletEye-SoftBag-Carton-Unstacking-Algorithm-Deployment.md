@@ -14,9 +14,10 @@ The overall interface of the AW3 platform is primarily divided into four major f
 </p>
 
 
+
+
 - Connection Management Section: 
 
-- Parameter Configuration Section: 
 
 - Display Configuration Section: 
 
