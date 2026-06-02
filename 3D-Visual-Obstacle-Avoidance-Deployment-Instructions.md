@@ -7,8 +7,7 @@
 ## 1. Introduction
 
 Visual obstacle avoidance is a system developed by MRDVS. Based on its self-
-developed S-series camera system using TOF-based RGBD cameras, it inte-
-grates deep learning and traditional 3D vision algorithms to create a precise,
+developed S-series camera system using TOF-based RGBD cameras, it integrates deep learning and traditional 3D vision algorithms to create a precise,
 real-time obstacle avoidance system suitable for diverse scenarios. This system
 is configurable on a single device and can be used in multi-device collaboration,
 possessing a degree of initiative and predictive capability.
@@ -354,7 +353,14 @@ tection of obstacles within 500 mm above the ground, as shown in Figure 14.
 
 ## 7. Networking
 
-Here we used NetAssist as the communication configuration tool
+Here we used NetAssist as the communication configuration tool, you can download it at https://www.cmsoft.cn/resource/102.html
+
+<p align="center">
+<img alt="Näyttökuva 2026-06-02 kello 9 42 36" src="https://github.com/user-attachments/assets/c65c8633-d35c-4e83-b12c-712988e689ae" />
+<br>
+  <em>Figure 16: Download site </em>
+</p>
+
 
 ### API Communication
 
@@ -397,15 +403,15 @@ Definition of the UDP Hex Data Packets Sent by the Obstacle Avoidance System:
 
 <p align="center">
 <img alt="PixPin_2026-06-01_05-29-59" src="https://github.com/user-attachments/assets/f6168daf-4f59-4f8a-b3c8-5e22c17a3f79" />
-<em>Figure 16: Local Host port in communication configuration tool</em>
+<em>Figure 17: Local Host port in communication configuration tool</em>
 </p>
 
 
-- Step 2: Enter the camera's IP address (as shown in LxCameraViewer) followed by the port number 6688 into the Remote section of the communication configuration tool (refer to the red box in Figure 17). Next, input the initial hex data package (as shown in the blue box). For the initial communication, send the No. 4 command to establish a UDP connection. Once the connection is established, obstacle avoidance results will be transmitted automatically at a frequency matching the current image frame rate. After modifying any parameters, you can verify the changes by checking the message sent from the camera to the device—note that the XX in the No. 1 message represents the current parameter.
+- Step 2: Enter the camera's IP address (as shown in LxCameraViewer) followed by the port number 6688 into the Remote section of the communication configuration tool (refer to the red box in Figure 18). Next, input the initial hex data package (as shown in the blue box). For the initial communication, send the No. 4 command to establish a UDP connection. Once the connection is established, obstacle avoidance results will be transmitted automatically at a frequency matching the current image frame rate. After modifying any parameters, you can verify the changes by checking the message sent from the camera to the device—note that the XX in the No. 1 message represents the current parameter.
 
 <p align="center">
 <img alt="PixPin_2026-06-01_05-29-20" src="https://github.com/user-attachments/assets/3a0411e4-8556-4deb-9108-f3a9102c79ab" />
-<em>Figure 17: Send initial communication package</em>
+<em>Figure 18: Send initial communication package</em>
 </p>
 
 
@@ -435,14 +441,14 @@ Definition of the TCP Hex Data Packets Sent by the Obstacle Avoidance System:
 
 - Step 1: Before using TCP communication, you need to confirm whether the currently used obstacle avoidance area has been set on the LxCameraViewer.
 
-- Step 2: Open the communication configuration tool, fill in the camera IP address shown in LxCameraViewer into the remote host section, and default port number 6688 into the Remote host section. As shown in Figure 18. 
+- Step 2: Open the communication configuration tool, fill in the camera IP address shown in LxCameraViewer into the remote host section, and default port number 6688 into the Remote host section. As shown in Figure 19. 
 
 
 - Step 3: Select hexadecimal format for both sending and receiving data, and then click Connect to start the communication. After establishing the TCP connection, obstacle avoidance results will be sent automatically, and the sending frequency is related to the current image frame rate. After modifying parameters, you can confirm whether the modification is successful through the message sent from the camera to the body; the 'XX' in the No. 1 message represents the current parameter.
 
 <p align="center">
 <img alt="PixPin_2026-06-01_07-49-47" src="https://github.com/user-attachments/assets/1539ddfc-730d-47a0-bee8-12bbee6750b7" />
-<em>Figure 18: TCP Connection</em>
+<em>Figure 19: TCP Connection</em>
 </p>
 
 - Parameters set via TCP remain effective until the camera is restarted, unless the power is cut off or other communication methods are used to modify them. If you want the parameters to remain effective after a power cycle, you can use the No. 10 message to save them as default parameters. The function of saving as default parameters is unique to TCP communication and is not supported by CAN or RS485.
@@ -451,12 +457,12 @@ Definition of the TCP Hex Data Packets Sent by the Obstacle Avoidance System:
 ---
 
 ## 8. Outputs
-You can see the real-time outputs at Algorithm -> Algorithm output, shown in Figure 19. 
+You can see the real-time outputs at Algorithm -> Algorithm output, shown in Figure 20. 
 
 <p align="center">
 <img alt="PixPin_2026-05-29_16-26-25" src="https://github.com/user-attachments/assets/010ed1e6-5ee4-4180-9725-4e50572b9c0b" />
 <br>
-  <em>Figure 19: Output </em>
+  <em>Figure 20: Output </em>
 </p>
 
 
