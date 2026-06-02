@@ -13,6 +13,12 @@ The overall interface of the AW3 platform is primarily divided into four major f
    <em> Figure 1：Interface overview </em>
 </p>
 
+## Parameter Configuration Section
+
+The Parameter Configuration Section contains five menus, the Device Connection, the Algorithm enable, the Parameters, the Soft-pack depalletizing, and the Result log. 
+
+### Device connection menu
+
 
 
 
