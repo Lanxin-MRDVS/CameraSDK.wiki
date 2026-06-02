@@ -168,8 +168,7 @@ Depending on your camera model, choose the right algorithm:
 | **S10 Pro** | Obstacle Avoidance 2.0 | 
 
 ### Step 1: Select Algorithm
-After completing the camera parameter configuration, click the [Algorithm] but-
-ton. The algorithm settings will appear in the status panel on the right, as shown
+After completing the camera parameter configuration, click the [Algorithm] button. The algorithm settings will appear in the status panel on the right, as shown
 in Figure 6. Select [Avoid Obstacle] for S10 cameras, and [Avoid Obstacle 2.0]
 for all other models. Please note that the version number is displayed only for
 [Avoid Obstacle 2.0]; it is not visible for [Avoid Obstacle 1.0].
@@ -184,12 +183,10 @@ for all other models. Please note that the version number is displayed only for
 Set Working mode to [WORK FOREVER] or [KEEP HEARTBEAT] based on
 your need as shown in Figure 7.
 The [KEEP FOREVER] mode will establish a long-lasting SDK, TCP/UDP
-channel between LxCameraViewer and camera system, after the LxCamer-
-aViewer sends a startup command once to the camera system, the avoidance
-algorithm in the camera system will continue to run independently and out-
-putting data.
+channel between LxCameraViewer and camera system, after the LxCameraViewer sends a startup command once to the camera system, the avoidance
+algorithm in the camera system will continue to run independently and outputting data.
 The [KEEP HEARTBEAT] mode add a security confirmation mechanism. The
-LxCameraViewer not only has to send the start command, but also has to send alight-weight data package to the camera system every fixed time interval. After
+LxCameraViewer not only has to send the start command, but also has to send a light-weight data package to the camera system every fixed time interval. After
 the camera receives the heart leap package, it will reply to the LxCameraViewer
 and tell it that the camera system is still alive, and continue to operate and output data. If the camera system hasn’t receive any heartbeat package from the
 LxCameraViewer in a fixed time interval, it will assume the connection is lost,
